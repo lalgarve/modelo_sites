@@ -1,0 +1,10 @@
+{
+  "nome": "Nascente",
+  "categoria": "monitoring",
+  "descricao": "Monitoramento claro de uma rede de água, com esquema dos reservatórios, vazão do dia e alertas.",
+  "design": "mixpanel",
+  "tom": "claro",
+  "cores": ["#fafafa", "#00332a", "#c4f1ed", "#7856ff"],
+  "fontes": ["Instrument Sans"],
+  "tags": ["água", "sensores", "IoT", "mapa", "alertas", "indústria", "infraestrutura", "gráfico", "verde", "saneamento"]
+}

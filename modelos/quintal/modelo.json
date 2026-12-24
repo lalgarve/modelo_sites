@@ -1,0 +1,10 @@
+{
+  "nome": "Quintal",
+  "categoria": "admin",
+  "descricao": "Gestão de tarefas de um festival, com quadro de colunas, visão em tabela e situação por cores.",
+  "design": "monday",
+  "tom": "claro",
+  "cores": ["#6161ff", "#fdab3d", "#ff7575", "#f0f3ff"],
+  "fontes": ["Poppins"],
+  "tags": ["kanban", "tarefas", "projetos", "equipe", "gestão", "colorido", "roxo", "eventos", "quadro", "arredondado"]
+}

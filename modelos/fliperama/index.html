@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fliperama</title>
+<link rel="stylesheet" href="../../fontes/fontes.css">
+<style>
+:root{color-scheme:dark;--f:#131313;--menta:#3cffd0;--uv:#5200ff;--am:#ffd02f;--rosa:#ff5fa8;--lar:#ff7a2f;--mudo:#a3a3a3}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--f);color:#fff;font:400 16px/1.5 "Space Grotesk",system-ui,sans-serif}
+h1,h2,h3,p{margin:0}a{color:inherit;text-decoration:none}
+.w{max-width:1300px;margin:auto;padding-inline:clamp(16px,3vw,32px)}
+:focus-visible{outline:3px solid #1eaedb;outline-offset:3px}
+.logo{display:block;font:400 clamp(76px,20.5vw,292px)/1.02 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:-.01em;white-space:nowrap;margin-top:4px}
+nav{display:flex;align-items:center;gap:8px;padding-block:16px;overflow-x:auto}nav button{flex:none;min-height:44px;padding:0 18px;border:1px solid #fff;border-radius:24px;background:none;color:#fff;font:700 15px "Space Grotesk",sans-serif;cursor:pointer}nav button[aria-pressed=true]{background:var(--menta);border-color:var(--menta);color:#000}
+.duo{display:grid;grid-template-columns:1.65fr 1fr;gap:40px;padding-block:8px 72px;align-items:start}
+.capa{display:block;background:var(--uv);border-radius:32px;overflow:hidden}.capa svg{display:block;width:100%;height:auto}.capa div{padding:28px 32px 34px}
+.capa h1{font:400 clamp(44px,5.4vw,80px)/1.2 Anton,sans-serif;text-transform:uppercase}.capa p{font-size:19px;margin-top:16px;max-width:36em}
+.bl{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px}.bl a{border-radius:24px;padding:24px;min-height:250px;display:flex;flex-direction:column;color:#000}.bl h2{font-size:28px;font-weight:700;line-height:1.08;letter-spacing:-.02em}.bl svg{width:76px;height:76px;margin-bottom:auto}.bl h2{margin-top:28px}
+.bl a:hover h2,.capa:hover h1,.lt a:hover{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:4px}
+.por{font-size:14px;margin-top:12px}
+aside{position:sticky;top:24px}aside h2{font-size:32px;font-weight:400;line-height:1.1;margin-bottom:24px}
+.lt{list-style:none;margin:0;padding:0 0 0 24px;border-left:1px dashed var(--menta)}.lt li{position:relative;padding-bottom:26px}.lt li::before{content:"";position:absolute;left:-30px;top:5px;width:11px;height:11px;border-radius:50%;background:var(--menta)}
+.lt time{font:400 13px "JetBrains Mono",monospace;color:var(--menta)}.lt a{display:block;font-size:19px;font-weight:700;line-height:1.25;margin-top:4px}.lt p{color:var(--mudo);margin-top:6px;font-size:15px}
+.nota{border:1px solid var(--menta);border-radius:24px;padding:24px;margin-top:8px}.nota b{font:400 72px/1 Anton,sans-serif;color:var(--menta)}.nota h3{font-size:22px;line-height:1.2;margin:8px 0}.nota p{color:#e9e9e9}
+.pod{background:var(--menta);color:#000}.pod .w{display:grid;grid-template-columns:1fr auto;gap:32px;align-items:center;padding-block:48px}.pod h2{font:400 clamp(44px,6vw,84px)/1.15 Anton,sans-serif;text-transform:uppercase}.pod p{font-size:19px;margin-top:10px}
+.pod button{width:104px;height:104px;border-radius:50%;border:0;background:#000;color:var(--menta);cursor:pointer}.barra{height:6px;border-radius:3px;background:#0003;margin-top:22px;max-width:520px}.barra i{display:block;height:100%;width:0;background:#000;border-radius:3px}
+footer{padding-block:32px;color:var(--mudo);font-size:15px}
+@media(max-width:900px){aside{position:static}.duo{grid-template-columns:1fr}}
+@media(max-width:520px){.bl{grid-template-columns:1fr}.bl a{min-height:200px}.capa{border-radius:24px}.capa div{padding:22px}.pod button{width:76px;height:76px}.pod .w{gap:16px}}
+</style>
+</head>
+<body>
+<div class="w"><a class="logo" href="#">Fliperama</a><nav id="nav" aria-label="Assuntos"></nav></div>
+<main><div class="w duo"><div>
+<a class="capa" href="#"><svg viewBox="0 0 860 420" aria-hidden="true"><path fill="#3cffd0" d="M0 0h860v420H0z"/><circle cx="640" cy="150" r="230" fill="#ffd02f"/><path fill="#ff5fa8" d="M0 330 200 190l150 90 160-130 350 200v70H0Z"/><path fill="#000" opacity=".18" d="M60 420h740l-60-26H140Z"/><path fill="#131313" d="M210 120q0-50 50-50h340q50 0 50 50v180q0 50-50 50H260q-50 0-50-50Z"/><path fill="#5200ff" d="M320 106h220v200H320z"/><path fill="#3cffd0" d="M350 270h40v36h-40zm60-40h40v76h-40zm60 24h40v52h-40z"/><path fill="#ffd02f" d="M400 140h24v24h-24zm36 26h24v24h-24zm-60 22h24v24h-24z"/><path fill="#fff" d="M252 176h16v-16h22v16h16v22h-16v16h-22v-16h-16z"/><circle cx="600" cy="168" r="15" fill="#ff5fa8"/><circle cx="572" cy="200" r="15" fill="#ffd02f"/><circle cx="280" cy="268" r="20" fill="#3a3a3a"/><circle cx="586" cy="268" r="20" fill="#3a3a3a"/><path fill="#fff" opacity=".12" d="M260 70h140L260 350q-50 0-50-50V120q0-50 50-50Z"/></svg><div><h1>O console feito por três amigos numa garagem de Olinda</h1><p>Ele roda só doze jogos, não tem internet e já tem fila de espera até março.</p><p class="por">Bento Lira, hoje</p></div></a>
+<div class="bl" id="bl"></div></div>
+<aside><h2>Agora há pouco</h2><ul class="lt" id="lt"></ul><div class="nota"><b>9</b><h3>Maré Alta é o jogo de pesca que a gente não sabia que queria</h3><p>Lento do jeito certo, com a melhor chuva já desenhada em pixel.</p></div></aside></div>
+<section class="pod"><div class="w"><div><h2>Ficha extra, o podcast</h2><p id="ep">Episódio 48: por que toda fase de água é ruim?</p><div class="barra"><i id="pr"></i></div></div><button id="play" aria-label="Tocar demonstração"><svg width="36" height="36" viewBox="0 0 36 36" fill="currentColor" aria-hidden="true"><path id="ic" d="M9 4v28l23-14Z"/></svg></button></div></section></main>
+<footer class="w">Publicação fictícia. Jogos, nomes e notícias são exemplos.</footer>
+<script>
+{const $=i=>document.getElementById(i),b=[['Música','#ffd02f','A banda que gravou um disco inteiro num videogame portátil','Nara Couto','<circle cx="38" cy="38" r="36"/><circle cx="38" cy="38" r="13" fill="#ffd02f"/><circle cx="38" cy="38" r="4"/><path d="M38 10a28 28 0 0 1 28 28" stroke="#ffd02f" stroke-width="3" fill="none"/>'],['Jogos','#ff5fa8','Refizemos a fase mais odiada da infância. Ela continua péssima','Davi Prates','<path d="M8 40a30 30 0 0 1 60 0v30l-10-9-10 9-10-9-10 9-10-9-10 9Z"/><circle cx="28" cy="38" r="8" fill="#fff"/><circle cx="50" cy="38" r="8" fill="#fff"/><circle cx="31" cy="38" r="3.5"/><circle cx="53" cy="38" r="3.5"/>'],['Cultura','#fff','Dentro do último salão de máquinas aberto 24 horas','Iolanda Sá','<path d="M16 4h44v14l-6 8v14l12 8v26H10V48l12-8V26l-6-8Z"/><path fill="#5200ff" d="M27 14h22v22H27z"/><circle cx="28" cy="51" r="4" fill="#ff5fa8"/><circle cx="44" cy="51" r="4" fill="#3cffd0"/>'],['Tecnologia','#ff7a2f','Seu próximo controle pode ser de papelão, e tudo bem','Caio Brandt','<path d="M20 22h36q18 0 18 26 0 18-12 18-7 0-13-12H27Q21 66 14 66 2 66 2 48q0-26 18-26Z"/><path fill="#ff7a2f" d="M17 38h6v-6h6v6h6v6h-6v6h-6v-6h-6z"/><circle cx="56" cy="36" r="5" fill="#ff7a2f"/><circle cx="48" cy="45" r="5" fill="#ff7a2f"/>']];
+const l=[['01:12','Trilha de “Neblina” chega em vinil verde','São 500 cópias, vendidas só no site da banda.'],['00:40','Estúdio adia “Casa de Força” para maio'],['23:55','Campeonato de pinball volta depois de seis anos','As inscrições abrem na segunda-feira.'],['22:18','Atualização conserta o cachorro que voava'],['21:03','Emulador brasileiro ganha versão para celular']];
+const ver=c=>{$('bl').innerHTML=b.filter(x=>c=='Tudo'||x[0]==c).map(x=>`<a href="#" style="background:${x[1]}"><svg viewBox="0 0 76 76" aria-hidden="true">${x[4]}</svg><h2>${x[2]}</h2><p class="por">${x[0]}, por ${x[3]}</p></a>`).join('');for(const n of $('nav').children)n.setAttribute('aria-pressed',n.textContent==c)};
+$('nav').innerHTML=['Tudo','Jogos','Música','Cultura','Tecnologia'].map(c=>`<button>${c}</button>`).join('');$('nav').onclick=e=>{if(e.target.matches('button'))ver(e.target.textContent)};ver('Tudo');
+$('lt').innerHTML=l.map(x=>`<li><time>${x[0]}</time><a href="#">${x[1]}</a>${x[2]?`<p>${x[2]}</p>`:''}</li>`).join('');
+let t=0,p=0;$('play').onclick=()=>{if(t){clearInterval(t);t=0}else t=setInterval(()=>{p=(p+.5)%100;$('pr').style.width=p+'%'},250);$('ic').setAttribute('d',t?'M8 5h7v26H8zM21 5h7v26h-7z':'M9 4v28l23-14Z');$('play').setAttribute('aria-label',t?'Pausar demonstração':'Tocar demonstração')}}
+</script>
+</body></html>
