@@ -1,0 +1,10 @@
+{
+  "nome": "Hora Certa",
+  "categoria": "blog",
+  "descricao": "Portal de notícias denso, com cobertura ao vivo minuto a minuto, editorias e foto grande na capa.",
+  "design": "aljazeera",
+  "tom": "claro",
+  "cores": ["#ffffff", "#fa9000", "#c31833", "#000000"],
+  "fontes": ["Roboto"],
+  "tags": ["notícias", "jornal", "portal", "ao vivo", "imprensa", "editorias", "laranja", "denso", "redação", "cobertura"]
+}

@@ -1,0 +1,10 @@
+{
+  "nome": "Marcão na Rede",
+  "categoria": "portfolio",
+  "descricao": "Página pessoal com cara de 1996: moldura preta, cartões coloridos, selos de novidade e contador de visitas.",
+  "design": "dell-1996",
+  "tom": "claro",
+  "cores": ["#000000", "#e91d2a", "#fcc20f", "#8c9ae0"],
+  "fontes": ["Archivo", "STIX Two Text"],
+  "tags": ["retrô", "anos 90", "nostalgia", "pessoal", "divertido", "colorido", "vintage", "técnico", "consertos", "humor"]
+}

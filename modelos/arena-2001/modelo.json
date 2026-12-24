@@ -1,0 +1,10 @@
+{
+  "nome": "Arena 2001",
+  "categoria": "monitoring",
+  "descricao": "Monitor de servidores de jogos com cara de console dos anos 2000: placas de metal, luzes e visor digital.",
+  "design": "nintendo-2001",
+  "tom": "claro",
+  "cores": ["#7a8aba", "#21242e", "#ecab37", "#e60012"],
+  "fontes": ["Archivo", "JetBrains Mono"],
+  "tags": ["jogos", "servidores", "retrô", "anos 2000", "console", "metal", "azul", "nostalgia", "jogadores", "divertido", "games"]
+}

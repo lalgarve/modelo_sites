@@ -1,0 +1,10 @@
+{
+  "nome": "Clínica Aurora",
+  "categoria": "institucional",
+  "descricao": "Site de clínica em papel creme e tons de terra, com serifa fina e agendamento em três toques.",
+  "design": "oura",
+  "tom": "claro",
+  "cores": ["#f7f1e8", "#224228", "#ddaa61", "#2a72de"],
+  "fontes": ["Newsreader", "Hanken Grotesk"],
+  "tags": ["saúde", "clínica", "bem-estar", "terapia", "agendamento", "calmo", "terroso", "serifa", "natural", "consultório", "spa"]
+}

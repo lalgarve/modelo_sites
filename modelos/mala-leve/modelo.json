@@ -1,0 +1,10 @@
+{
+  "nome": "Mala Leve",
+  "categoria": "blog",
+  "descricao": "Blog de viagem com busca por destino, filtros por tipo de passeio e cartões grandes para salvar.",
+  "design": "airbnb",
+  "tom": "claro",
+  "cores": ["#ff385c", "#222222", "#ffffff", "#f7f7f7"],
+  "fontes": ["Figtree"],
+  "tags": ["viagem", "turismo", "destinos", "roteiros", "praia", "cartões", "favoritos", "guia", "vermelho", "amigável"]
+}

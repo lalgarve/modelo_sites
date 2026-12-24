@@ -1,0 +1,10 @@
+{
+  "nome": "Nuno Valente",
+  "categoria": "portfolio",
+  "descricao": "Portfólio de animação em fundo preto, com letras gigantes, degradês vivos e trabalhos que se movem.",
+  "design": "framer",
+  "tom": "escuro",
+  "cores": ["#090909", "#ffffff", "#d44df0", "#ff7a3d"],
+  "fontes": ["Inter"],
+  "tags": ["animação", "motion", "vídeo", "designer", "degradê", "moderno", "ousado", "criativo", "movimento", "roxo"]
+}

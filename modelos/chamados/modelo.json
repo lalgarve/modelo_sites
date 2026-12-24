@@ -1,0 +1,10 @@
+{
+  "nome": "Chamados",
+  "categoria": "admin",
+  "descricao": "Central de atendimento escura e densa, com lista à esquerda, conversa ao lado e atalhos de teclado.",
+  "design": "linear.app",
+  "tom": "escuro",
+  "cores": ["#010102", "#5e6ad2", "#0f1011", "#d0d6e0"],
+  "fontes": ["Inter"],
+  "tags": ["suporte", "atendimento", "tickets", "help desk", "lista", "produtividade", "teclado", "conversa", "roxo", "equipe", "modo escuro"]
+}

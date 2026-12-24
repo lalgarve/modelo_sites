@@ -1,0 +1,10 @@
+{
+  "nome": "Caixa Clara",
+  "categoria": "admin",
+  "descricao": "Painel financeiro com saldo sobre degradê, entradas e saídas por mês, lançamentos com filtro e contas a pagar.",
+  "design": "stripe",
+  "tom": "claro",
+  "cores": ["#533afd", "#1c1e54", "#f6f9fc", "#ea2261"],
+  "fontes": ["Inter"],
+  "tags": ["financeiro", "finanças", "dinheiro", "dashboard", "pagamentos", "banco", "gráfico", "tabela", "degradê", "roxo", "contabilidade"]
+}

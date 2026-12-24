@@ -1,0 +1,10 @@
+{
+  "nome": "Helena Prado",
+  "categoria": "portfolio",
+  "descricao": "Portfólio de fotógrafa em que a interface quase some: letras pequenas, muito branco e imagens em tela cheia.",
+  "design": "ysl",
+  "tom": "claro",
+  "cores": ["#ffffff", "#000000", "#f8f7f5", "#999999"],
+  "fontes": ["Inter"],
+  "tags": ["fotografia", "fotógrafa", "moda", "arte", "galeria", "minimalista", "preto e branco", "luxo", "elegante", "editorial"]
+}

@@ -1,0 +1,10 @@
+{
+  "nome": "Agenda Boa",
+  "categoria": "admin",
+  "descricao": "Agenda de consultório com o dia em linha do tempo, presença dos pacientes e tarefas da recepção.",
+  "design": "todoist",
+  "tom": "claro",
+  "cores": ["#fefdfc", "#e34432", "#ebf5f0", "#fff5db"],
+  "fontes": ["Inter", "Figtree"],
+  "tags": ["agenda", "calendário", "consultório", "pacientes", "saúde", "horários", "recepção", "tarefas", "vermelho", "leve"]
+}
