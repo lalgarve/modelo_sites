@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nascente</title>
+<link rel="stylesheet" href="../../fontes/fontes.css">
+<style>
+:root{--t:#1f2023;--c:#4b4b4b;--fio:#e2e2e2;--pi:#00332a;--me:#c4f1ed;--v:#7856ff;--co:#ff824d}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fafafa;color:var(--t);font:400 16px/1.45 "Instrument Sans",system-ui,sans-serif}
+h1,h2,p{margin:0;font-weight:500}p{font-weight:400}button{font:inherit;color:inherit;cursor:pointer}h1{font-size:clamp(32px,3.6vw,48px);line-height:1.08;letter-spacing:-.03em;text-wrap:balance}h2{font-size:22px;letter-spacing:-.015em}
+:focus-visible{outline:3px solid var(--v);outline-offset:2px}
+.w{max-width:1400px;margin:auto;border-inline:1px solid var(--fio);background:#fafafa}
+nav{display:flex;align-items:center;gap:8px;padding:14px 28px;border-bottom:1px solid var(--fio)}nav b{display:flex;align-items:center;gap:10px;font-size:20px;font-weight:600;margin-right:auto}
+nav a{padding:9px 14px;border-radius:99px;font-size:15px;font-weight:500;text-decoration:none;color:inherit}nav a:hover{background:#ededed}nav a[aria-current]{background:var(--t);color:#fff}
+.cab{display:flex;flex-wrap:wrap;gap:20px;align-items:end;padding:36px 28px 28px}.cab div{margin-right:auto}.cab p{color:var(--c);margin-top:10px;font-size:17px}
+.pin{background:var(--pi);color:#fff;border-radius:24px;margin:0 28px 28px;overflow:hidden;display:grid;grid-template-columns:1.9fr 1fr}
+.pin svg{display:block;width:100%;height:auto}.pin svg text{fill:#fff;font-size:16px}.pin h2{color:var(--me)}.re{cursor:pointer}.re:hover .cx,.re[aria-pressed=true] .cx{stroke:#fff;stroke-width:4}
+.det{background:#1a4840;padding:28px;display:flex;flex-direction:column}.det b{font-size:64px;font-weight:400;letter-spacing:-.05em;line-height:1;margin:20px 0 4px}.det dl{margin:24px 0}.det dl div{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-top:1px solid #ffffff2e}.det dd{margin:0;font-weight:500}.det button{margin-top:auto;min-height:46px;border:0;border-radius:99px;background:var(--me);color:var(--pi);font-weight:600}
+.g{display:grid;grid-template-columns:2fr 1fr;border-top:1px solid var(--fio)}.g>section{padding:28px}.g>section+section{border-left:1px solid var(--fio)}
+.lin{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:16px}.lin span{color:var(--c);font-size:15px}
+#gr{display:block;width:100%;height:270px}#gr text{font-size:13px;fill:var(--c)}
+ul{list-style:none;margin:0;padding:0}.al li{display:grid;grid-template-columns:12px 1fr;gap:12px;padding:14px 0;border-top:1px solid var(--fio)}.al i{width:12px;height:12px;border-radius:50%;margin-top:6px;background:var(--co)}.al .ok i{background:#0c8f75}.al b{font-weight:600}.al p{color:var(--c);font-size:15px}.al button{margin-top:8px;min-height:40px;border:0;border-radius:99px;background:#ededed;padding:0 16px;font-size:15px;font-weight:500}
+.k{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--fio)}.k div{padding:24px 28px}.k div+div{border-left:1px solid var(--fio)}.k b{display:block;font-size:42px;font-weight:400;letter-spacing:-.04em;line-height:1.1;white-space:nowrap}.k span{color:var(--c)}
+.nt{padding:20px 28px;border-top:1px solid var(--fio);font-size:14px;color:var(--c)}
+@media(max-width:1000px){.pin,.g{grid-template-columns:1fr}.g>section+section{border-left:0;border-top:1px solid var(--fio)}.k{grid-template-columns:1fr 1fr}.k div:nth-child(3){border-left:0}.k div:nth-child(n+3){border-top:1px solid var(--fio)}.det{display:grid;grid-template-columns:1fr 1.4fr;column-gap:32px;align-items:start}.det dl{grid-column:2;grid-row:1/5;margin:0}.det button{margin-top:18px}}
+@media(max-width:600px){nav,.cab{padding-inline:16px}nav a{padding:9px 11px}nav a:nth-of-type(3){display:none}.cab{padding-top:24px}.pin{margin:0 8px 16px;border-radius:20px}.pin svg text{font-size:25px}.det{display:flex;align-items:stretch;padding:20px}.det dl{margin:18px 0}.g>section{padding:22px 16px}.k div{padding:16px}.k b{font-size:30px}.nt{padding-inline:16px}}
+</style>
+</head>
+<body><div class="w">
+<nav><b><svg width="26" height="30" viewBox="0 0 26 30" aria-hidden="true"><path d="M13 0q13 14 13 19a13 11 0 0 1-26 0Q0 14 13 0Z" fill="#00332a"/><path d="M5 19q4-4 8 0t8 0" stroke="#c4f1ed" stroke-width="2.6" fill="none"/></svg>Nascente</b><a href="#" aria-current="page">Rede</a><a href="#alertas">Alertas</a><a href="#vazao">Vazão</a></nav>
+<header class="cab"><div><h1 id="ti"></h1><p>Quatro reservatórios, 61 sensores, 28 mil casas atendidas</p></div></header>
+<section class="pin"><svg viewBox="0 0 900 500" role="group" aria-label="Esquema da rede. Escolha um reservatório" id="mp"></svg><div class="det" id="de" aria-live="polite"></div></section>
+<section class="k"><div><b id="vz">312 L/s</b><span>vazão agora</span></div><div><b>7,2</b><span>pH médio</span></div><div><b>0,8 mg/L</b><span>cloro residual</span></div><div><b>11%</b><span>de perda na rede</span></div></section>
+<div class="g"><section id="vazao"><div class="lin"><h2>Vazão de hoje</h2><span>litros por segundo</span></div><svg id="gr" role="img" aria-label="Gráfico da vazão ao longo do dia, com picos às 7h e às 19h"></svg></section><section id="alertas"><h2 style="margin-bottom:16px">Alertas</h2><ul class="al" id="al"></ul></section></div>
+<p class="nt">Rede, sensores e medições simulados para demonstração.</p></div>
+<script>
+{const $=i=>document.getElementById(i),R=[{n:'Alto da Serra',x:90,y:60,v:91,c:'2.400 m³',e:'142 L/s',s:'138 L/s'},{n:'Jardim',x:400,y:120,v:68,c:'1.800 m³',e:'74 L/s',s:'81 L/s'},{n:'Vila Nova',x:690,y:70,v:23,c:'900 m³',e:'18 L/s',s:'46 L/s'},{n:'Centro',x:560,y:320,v:77,c:'3.100 m³',e:'110 L/s',s:'104 L/s'}];let s=2,at=[0,0,0];
+const al=[['Vila Nova abaixo de 30%','A entrada caiu à 0h40. Bomba 2 sem resposta.'],['Pressão alta na rua das Palmeiras','4,1 bar, há 12 minutos.'],['Cloro ajustado no Centro','Resolvido às 23h15.']];at[2]=1;
+const ma=()=>{$('mp').innerHTML=`<path d="M0 420Q200 360 380 430T900 400V500H0Z" fill="#0b4a3e"/><path d="M0 460Q220 410 420 465T900 446V500H0Z" fill="#13594b"/><g fill="none" stroke-linejoin="round"><path d="M200 190V250H400M510 210H690M455 250V390H560M745 200V390H670" stroke="#1f5c51" stroke-width="18"/><path d="M200 190V250H400M510 210H690M455 250V390H560M745 200V390H670" stroke="#c4f1ed" stroke-width="4" stroke-dasharray="3 13" stroke-linecap="round"/></g>`+R.map((r,i)=>{const h=120*r.v/100,b=r.v<30;return`<g class="re" role="button" tabindex="0" aria-pressed="${i==s}" aria-label="${r.n}, ${r.v}% cheio" data-i="${i}" transform="translate(${r.x} ${r.y})"><rect class="cx" width="110" height="130" rx="14" fill="#002019" stroke="#5f978b" stroke-width="2"/><clipPath id="k${i}"><rect x="5" y="5" width="100" height="120" rx="10"/></clipPath><path clip-path="url(#k${i})" fill="${b?'#ff824d':'#7fd8cd'}" d="M0 ${130-h}q27-9 55 0t55 0V130H0Z"/><text x="55" y="${r.v>55?88:70}" text-anchor="middle" style="font-size:30px;font-weight:600;fill:${r.v>55?'#00332a':'#fff'}">${r.v}%</text><text x="55" y="-14" text-anchor="middle">${r.n}</text></g>`}).join('');
+const r=R[s];$('de').innerHTML=`<h2>${r.n}</h2><b>${r.v}%</b><span>${r.v<30?'nível baixo':'nível normal'}</span><dl><div><dt>Capacidade</dt><dd>${r.c}</dd></div><div><dt>Entrada</dt><dd>${r.e}</dd></div><div><dt>Saída</dt><dd>${r.s}</dd></div></dl>${r.v<30?'<button id="bo">Ligar bomba reserva</button>':''}`;$('ti').textContent=R.some(r=>r.v<30)?'Vila Nova está ficando sem água':'Toda a rede está abastecida'};
+const esc=e=>{const g=e.target.closest('.re');if(g){s=+g.dataset.i;ma();$('mp').querySelector(`[data-i="${s}"]`).focus()}};$('mp').onclick=esc;$('mp').onkeydown=e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();esc(e)}};
+$('de').onclick=e=>{if(e.target.id=='bo'){R[2].v=34;R[2].e='58 L/s';at[0]=1;al[0]=['Vila Nova enchendo de novo','Bomba reserva ligada agora (simulação).'];ma();la()}};
+const la=()=>{$('al').innerHTML=al.map((a,i)=>`<li class="${at[i]?'ok':''}"><i></i><div><b>${a[0]}</b><p>${a[1]}</p>${at[i]?'':`<button data-a="${i}">${i?'Marcar como visto':'Ver reservatório'}</button>`}</div></li>`).join('')};$('al').onclick=e=>{const i=e.target.dataset.a;if(i=='0'){s=2;ma();$('mp').scrollIntoView({block:'center'})}else if(i){at[i]=1;la()}};
+const d=[120,96,84,82,104,190,318,402,366,300,276,290,318,304,262,248,270,330,396,418,372,290,214,150],des=()=>{const W=$('gr').clientWidth,H=270,x=i=>38+i*(W-46)/23,y=v=>H-28-v/450*(H-44),l=d.map((v,i)=>(i?'L':'M')+x(i)+' '+y(v)).join('');$('gr').innerHTML=[0,150,300,450].map(v=>`<path d="M38 ${y(v)}H${W-8}" stroke="#e2e2e2"/><text x="30" y="${y(v)+4}" text-anchor="end">${v}</text>`).join('')+`<path d="${l}V${y(0)}H38Z" fill="#dad0ff" opacity=".6"/><path d="${l}" fill="none" stroke="#7856ff" stroke-width="2.5" stroke-linejoin="round"/>`+[7,19].map(i=>`<circle cx="${x(i)}" cy="${y(d[i])}" r="5" fill="#1f2023"/><text x="${x(i)}" y="${y(d[i])-11}" text-anchor="middle" style="fill:#1f2023;font-weight:600">${d[i]}</text>`).join('')+[0,6,12,18,23].map(i=>`<text x="${x(i)}" y="${H-6}" text-anchor="${i==23?"end":"middle"}">${i}h</text>`).join('')};
+const ro=new ResizeObserver(()=>{des();ma()});ro.observe($('gr'));ma();la();setInterval(()=>{if(!document.hidden)$('vz').textContent=306+Math.round(Math.random()*14)+' L/s'},3000)}
+</script>
+</body></html>

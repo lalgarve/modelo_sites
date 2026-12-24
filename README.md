@@ -22,6 +22,9 @@ Cada modelo é um único arquivo, em `modelos/<nome>/index.html`. Ao copiar, lev
 
 `npm test` confere a busca.
 
-## Origem dos designs
+## Origem e licenças
 
-Os modelos são inspirados nas descrições do awesome-design-md-pages (licença MIT). Empresas, pessoas e números são fictícios, e não há vínculo com as marcas descritas. As fontes são livres (SIL OFL), com as licenças em `fontes/`.
+- **Designs:** os modelos são inspirados nas descrições do awesome-design-md-pages. Parte delas é MIT e parte segue a [licença do getdesign.md](https://getdesign.md/license), que permite projetos comerciais e de clientes, mas não a republicação dos arquivos `DESIGN.md`. Por isso, eles não são copiados para cá.
+- **Marcas:** não há vínculo com as marcas descritas. Não use nomes ou logos delas, nem deixe um site parecido a ponto de confundir.
+- **Fontes:** só entram fontes gratuitas para uso comercial. Todas são SIL Open Font License 1.1, com as licenças em `fontes/`. Leve o texto da licença junto quando entregar os arquivos.
+- **Conteúdo:** empresas, pessoas e números são fictícios.

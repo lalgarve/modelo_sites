@@ -1,0 +1,10 @@
+{
+  "nome": "Vagar",
+  "categoria": "blog",
+  "descricao": "Revista de ensaios em tom de papel, com colagens, índice lateral e barra que mostra o avanço da leitura.",
+  "design": "anthropic",
+  "tom": "claro",
+  "cores": ["#faf9f5", "#141413", "#e8e6dc", "#d97757"],
+  "fontes": ["Newsreader", "Hanken Grotesk"],
+  "tags": ["ensaios", "revista", "leitura", "texto longo", "papel", "calmo", "artigo", "serifa", "bege", "editorial", "colagem"]
+}

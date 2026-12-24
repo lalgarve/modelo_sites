@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Otávio Reis</title>
+<link rel="stylesheet" href="../../fontes/fontes.css">
+<style>
+:root{--t:#414141;--p:#000;--m:#6b6b6b;--fio:#c1c1c1;--az:#0b6ec5}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fafafa;color:var(--t);font:400 16px/24px "JetBrains Mono",ui-monospace,Menlo,monospace;font-variant-ligatures:none}
+h1,h2,h3,p,ul,pre,dl,dd{margin:0;padding:0;font:inherit}b,h1,h2,h3{font-weight:700;color:var(--p)}
+a{color:var(--az);text-decoration:none}a:hover{background:var(--az);color:#fff}:focus-visible{outline:2px solid #1e9de7;outline-offset:2px}
+.w{max-width:1120px;margin:auto;padding:24px clamp(16px,4vw,48px)}
+.bar{display:flex;flex-wrap:wrap;border:1px solid var(--t);background:#fff}.bar>*{padding:11px 16px;border-right:1px solid var(--t)}.bar h1{flex:1;border:0}.bar a{border-width:0 0 0 1px;border-style:solid;border-color:var(--t)}.bar .c{background:#f35815;color:#000;font-weight:700}.bar .c:hover{background:#000;color:#fff}
+.av{background:#fbca00;color:#000;padding:0 16px;margin:24px 0 48px;display:inline-block}.av a{color:#000;font-weight:700}.av a:hover{background:#000;color:#fff}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+section{border-top:2px dotted var(--t);padding:24px 0 48px}section>h2,.g h2{border-bottom:1px solid var(--fio);margin-bottom:24px}
+p+p{margin-top:24px}pre{color:var(--p);overflow-x:auto}
+ul{list-style:none}li{padding-left:2ch;position:relative}li::before{content:"*";position:absolute;left:0}
+.pj{border:1px solid var(--t);background:#fff}.pj article{display:grid;grid-template-columns:22ch 1fr 16ch;gap:0 24px;padding:16px;border-bottom:1px solid var(--t)}.pj article:last-child{border:0}.pj span{color:var(--m)}
+.fil{display:flex;flex-wrap:wrap;gap:0 2ch;margin-bottom:12px}.fil button{min-height:44px;border:0;background:none;font:inherit;color:var(--az);padding:0;cursor:pointer}.fil button[aria-pressed=true]{color:#000;font-weight:700}
+.bt{display:grid;grid-template-columns:16ch 1fr 5ch;gap:16px}.bt i{font-style:normal;overflow:hidden;white-space:nowrap;color:var(--p)}
+table{width:100%;border-collapse:collapse}td{border-top:1px dashed var(--t);padding:12px 0;vertical-align:top}td:first-child{width:18ch;color:var(--m)}
+.q{border:1px solid var(--t);border-width:1px 0;padding:24px 0}.q span{color:var(--m)}
+footer{border-top:1px dashed var(--t);padding-top:24px;color:var(--m)}
+@media(max-width:860px){.g{grid-template-columns:1fr;gap:32px}.pj article{grid-template-columns:1fr auto}.pj p{grid-column:1/-1;grid-row:2}}
+@media(max-width:520px){.bar h1{flex:1 0 100%;border-bottom:1px solid var(--t)}.bar a{flex:1;text-align:center}.bar a:nth-child(2){border-left:0}.bar>*{padding:11px 8px}.av{margin-bottom:32px}.bt{grid-template-columns:12ch 1fr 4ch;gap:8px}td{display:block}td:first-child{width:auto;padding-bottom:0}td+td{border:0;padding-top:0}pre{font-size:15px}}
+</style>
+</head>
+<body><div class="w">
+<header class="bar"><h1>Otávio Reis</h1><a href="#projetos">Projetos</a><a href="#percurso">Percurso</a><a class="c" href="#contato">Contato</a></header>
+<p class="av">Aberto a projetos a partir de março. <a href="#contato">Escreva</a></p>
+<main>
+<div class="g" style="padding-bottom:48px"><div><h2>Faço sistemas que não acordam ninguém às 3 da manhã</h2><p>Sou programador há onze anos. Trabalho com bancos de dados, filas e tudo aquilo que só aparece quando quebra.</p><p>Hoje ajudo empresas pequenas a crescer sem reescrever tudo do zero.</p><p><b>O que eu entrego:</b></p><ul><li>Sistema novo, do desenho ao ar</li><li>Banco lento diagnosticado e corrigido</li><li>Migração sem parar o serviço</li><li>Documentação que a equipe lê</li></ul></div>
+<div><h2>Um pedido, do clique ao banco</h2><pre role="img" aria-label="Diagrama: o site envia o pedido para a API, que grava no banco e manda para a fila; a fila aciona nota fiscal e e-mail">
+┌────────┐       ┌───────┐
+│  site  │──────&gt;│  API  │
+└────────┘       └───┬───┘
+                     │
+         ┌───────────┴──┐
+         v              v
+    ┌─────────┐    ┌─────────┐
+    │  banco  │    │  fila   │
+    └────┬────┘    └────┬────┘
+         │              │
+    ┌────┴────┐    ┌────┴────┐
+    │  cópia  │    │  nota   │
+    │ de hora │    │ fiscal  │
+    │ em hora │    │ e-mail  │
+    └─────────┘    └─────────┘</pre></div></div>
+<section id="projetos"><h2>Projetos</h2><div class="fil" id="fil" role="group" aria-label="Filtrar projetos"></div><div class="pj" id="pj"></div></section>
+<section><h2>Onde passo o tempo</h2><div id="bt"></div></section>
+<section id="percurso"><h2>Percurso</h2><table><tr><td>2022 a hoje</td><td><b>Independente</b><br>Nove clientes, de cooperativa agrícola a editora.</td></tr><tr><td>2018 a 2022</td><td><b>Líder técnico, Rota Entregas</b><br>De 200 para 40 mil entregas por dia.</td></tr><tr><td>2015 a 2018</td><td><b>Programador, Banco Maré</b><br>Primeira versão do aplicativo.</td></tr></table></section>
+<section><h2>Quem já trabalhou comigo</h2><div class="q"><p>“O Otávio apagou metade do nosso código e tudo ficou mais rápido. Depois explicou por quê.”</p><p><span>Depoimento de exemplo, cliente fictício</span></p></div></section>
+<section id="contato"><h2>Contato</h2><p>O melhor caminho é o e-mail. Respondo em até dois dias úteis.</p><p><a href="mailto:oi@otavioreis.example">oi@otavioreis.example</a></p></section>
+</main><footer>Pessoa, empresas e projetos fictícios.</footer></div>
+<script>
+{const $=i=>document.getElementById(i),p=[['fila-mansa','Fila de tarefas em um único arquivo, sem servidor.','Código aberto','2026'],['Editora Mourão','Loja que aguenta lançamento sem cair.','Cliente','2025'],['sql-legível','Formata consultas do jeito que se lê em voz alta.','Código aberto','2025'],['Cooperativa Araçá','Pesagem da colheita funcionando sem internet.','Cliente','2024'],['Rota Entregas','Banco dividido em oito, sem parar o serviço.','Emprego','2021']];
+const ver=f=>{$('pj').innerHTML=p.filter(x=>f=='Todos'||x[2]==f).map(x=>`<article><h3>${x[0]}</h3><p>${x[1]}</p><span>${x[3]}</span></article>`).join('');for(const b of $('fil').children)b.setAttribute('aria-pressed',b.dataset.f==f),b.textContent=b.dataset.f==f?`[${b.dataset.f}]`:b.dataset.f};
+$('fil').innerHTML=['Todos','Código aberto','Cliente','Emprego'].map(f=>`<button data-f="${f}"></button>`).join('');$('fil').onclick=e=>{if(e.target.dataset.f)ver(e.target.dataset.f)};ver('Todos');
+$('bt').innerHTML=[['Go',42],['PostgreSQL',31],['Python',17],['Café',10]].map(x=>`<div class="bt"><span>${x[0]}</span><i aria-hidden="true"><span style="display:block;overflow:hidden;width:${x[1]*2}%">${'█'.repeat(90)}</span></i><span>${x[1]}%</span></div>`).join('')}
+</script>
+</body></html>

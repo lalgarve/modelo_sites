@@ -1,0 +1,10 @@
+{
+  "nome": "Acervo",
+  "categoria": "admin",
+  "descricao": "Gestão de acervo de museu com galeria e tabela, ficha lateral de cada peça e cadastro de empréstimos.",
+  "design": "airtable",
+  "tom": "claro",
+  "cores": ["#ffffff", "#181d26", "#aa2d00", "#fcab79"],
+  "fontes": ["Instrument Sans"],
+  "tags": ["acervo", "museu", "catálogo", "galeria", "tabela", "cadastro", "biblioteca", "coleção", "fichas", "empréstimo"]
+}

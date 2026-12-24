@@ -1,0 +1,10 @@
+{
+  "nome": "Escola Girassol",
+  "categoria": "institucional",
+  "descricao": "Site de escola infantil com bichos de massinha, cartões de cores fortes e um dia de aula contado hora a hora.",
+  "design": "clay",
+  "tom": "claro",
+  "cores": ["#fffaf0", "#ff4d8b", "#b8a4ed", "#e8b94a"],
+  "fontes": ["Fredoka", "Inter"],
+  "tags": ["escola", "educação", "infantil", "crianças", "colorido", "divertido", "matrícula", "arredondado", "ilustração", "creche"]
+}

@@ -1,0 +1,10 @@
+{
+  "nome": "Hotel Penumbra",
+  "categoria": "institucional",
+  "descricao": "Site de hotel de luxo em preto e branco, com cenas noturnas de tela cheia e letras espaçadas.",
+  "design": "bugatti",
+  "tom": "escuro",
+  "cores": ["#000000", "#ffffff", "#999999", "#262626"],
+  "fontes": ["Jost", "Source Serif 4", "JetBrains Mono"],
+  "tags": ["hotel", "luxo", "hospedagem", "reserva", "preto e branco", "minimalista", "elegante", "cinematográfico", "viagem", "quartos", "modo escuro"]
+}

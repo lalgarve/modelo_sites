@@ -1,0 +1,10 @@
+{
+  "nome": "Frota Zero",
+  "categoria": "monitoring",
+  "descricao": "Monitor de frota elétrica que mostra um veículo por vez, grande, com carga, autonomia e rota do dia.",
+  "design": "tesla",
+  "tom": "claro",
+  "cores": ["#ffffff", "#171a20", "#3e6ae1", "#f4f4f4"],
+  "fontes": ["Figtree"],
+  "tags": ["frota", "veículos", "elétrico", "bateria", "entregas", "logística", "minimalista", "limpo", "transporte", "autonomia"]
+}

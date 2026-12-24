@@ -1,0 +1,10 @@
+{
+  "nome": "Fliperama",
+  "categoria": "blog",
+  "descricao": "Blog de jogos e música em fundo preto, com blocos de cor vibrante e uma linha do tempo de notas curtas.",
+  "design": "theverge",
+  "tom": "escuro",
+  "cores": ["#131313", "#3cffd0", "#5200ff", "#ffd02f"],
+  "fontes": ["Anton", "Space Grotesk", "JetBrains Mono"],
+  "tags": ["jogos", "games", "música", "notícias", "tecnologia", "neon", "vibrante", "jovem", "linha do tempo", "colorido"]
+}

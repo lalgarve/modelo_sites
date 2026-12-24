@@ -1,0 +1,10 @@
+{
+  "nome": "Caderno da Íris",
+  "categoria": "blog",
+  "descricao": "Blog pessoal em folha branca sobre papel colorido, com marca-texto, busca de textos e cor de fundo à escolha.",
+  "design": "basecamp",
+  "tom": "claro",
+  "cores": ["#fcf7ff", "#ffdc74", "#2377d2", "#29353c"],
+  "fontes": ["Work Sans", "JetBrains Mono"],
+  "tags": ["pessoal", "diário", "escrita", "simples", "pastel", "leitura", "crônicas", "caderno", "marca-texto"]
+}

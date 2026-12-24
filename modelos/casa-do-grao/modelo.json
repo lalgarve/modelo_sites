@@ -1,0 +1,10 @@
+{
+  "nome": "Casa do Grão",
+  "categoria": "institucional",
+  "descricao": "Site de cafeteria em tons de creme e verde, com cardápio filtrável, sacola flutuante e lojas com horário.",
+  "design": "starbucks",
+  "tom": "claro",
+  "cores": ["#f2f0eb", "#006241", "#1e3932", "#cba258"],
+  "fontes": ["Figtree"],
+  "tags": ["cafeteria", "restaurante", "comida", "cardápio", "loja", "verde", "creme", "aconchegante", "pedido", "arredondado"]
+}

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vão Livre</title>
+<link rel="stylesheet" href="../../fontes/fontes.css">
+<style>
+:root{--sol:#ffed00;--p:#000}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;color:#222;background:#fff;font:400 17px/1.5 "Hanken Grotesk",system-ui,sans-serif}
+h1,h2,h3,p{margin:0}h1,h2,h3{color:#000;font-weight:700;line-height:.98;letter-spacing:-.02em;text-wrap:balance}a{color:inherit}
+.w{max-width:1360px;margin:auto;padding-inline:clamp(16px,4vw,56px)}
+.bt{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border:1px solid #000;border-radius:2px;background:none;font:700 16px/1 "Hanken Grotesk",sans-serif;text-decoration:none;cursor:pointer;color:#000}
+.bt.s{background:var(--sol);border-color:var(--sol)}.bt.s:hover{background:#e6d200}
+:focus-visible{outline:3px solid #337ab7;outline-offset:2px}
+nav .w{display:flex;align-items:center;gap:32px;height:80px}nav b{display:flex;align-items:center;gap:12px;font-size:22px;color:#000;margin-right:auto;letter-spacing:-.02em}
+nav a:not(.bt){font-weight:700;text-decoration:none}nav a:not(.bt):hover{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:8px;text-decoration-color:var(--sol)}
+.cena{display:block;width:100%;height:clamp(260px,40vw,560px)}
+.topo{background:#000;color:#fff}.topo .w{display:grid;grid-template-columns:1.5fr 1fr;gap:32px 64px;align-items:end;padding-block:48px 72px}
+.topo h1{color:#fff;font-size:clamp(44px,6vw,88px)}.topo p{font-size:19px;margin-bottom:24px}
+.sec{padding-block:clamp(56px,7vw,104px)}h2{font-size:clamp(36px,4.2vw,60px)}
+.fil{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0}.fil button{min-height:44px;padding:0 20px;border-radius:46px;border:1px solid #000;background:#fff;color:#000;font:600 15px "Hanken Grotesk",sans-serif;cursor:pointer}.fil button[aria-pressed=true]{background:#000;color:#fff}
+.gr{display:grid;grid-template-columns:repeat(3,1fr);gap:32px 20px}.gr svg{display:block;width:100%;height:auto}.gr h3{font-size:24px;margin:18px 0 6px}
+.promo{background:var(--sol);color:#000;padding:28px;display:flex;flex-direction:column;align-items:flex-start;min-height:300px}.promo h3{font-size:34px;margin:0}.promo .bt{margin-top:auto}
+.num{background:#000;color:#fff}.num h2{color:#fff}.num dl{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin:56px 0 0}.num div div{border-top:1px solid #ffffff55;padding-top:16px}.num dt{font-size:16px;color:#ffffffc0}.num dd{margin:0 0 6px;font-size:clamp(40px,4.6vw,68px);font-weight:700;line-height:1;letter-spacing:-.03em}
+.proc .w{display:grid;grid-template-columns:1fr 1.6fr;gap:48px}.proc ol{margin:0;padding:0;list-style:none}.proc li{display:grid;grid-template-columns:11em 1fr;gap:20px;padding:22px 0;border-top:1px solid #000}.proc h3{font-size:22px;line-height:1.2}
+.con{background:#f7f7f7}.con form{display:grid;grid-template-columns:1fr 1fr auto;gap:12px;margin-top:32px}.con input{height:52px;border:1px solid #000;border-radius:2px;padding:0 16px;font:inherit;background:#fff}#ok{margin-top:12px;min-height:26px;font-weight:700}
+footer{background:#000;color:#fff;font-size:15px}footer .w{display:flex;flex-wrap:wrap;gap:8px 32px;padding-block:32px}footer b{margin-right:auto}
+@media(max-width:900px){.gr{grid-template-columns:1fr 1fr}.topo .w,.proc .w{grid-template-columns:1fr}.num dl{grid-template-columns:1fr 1fr}nav{font-size:16px}nav .w{gap:22px}}
+@media(max-width:600px){nav a:not(.bt){display:none}nav .w{height:68px}.gr,.con form{grid-template-columns:1fr}.promo{min-height:240px}.topo .w{padding-block:32px 48px}.proc li{grid-template-columns:1fr;gap:6px}.con .bt{justify-content:center}}
+</style>
+</head>
+<body>
+<nav><div class="w"><b><svg width="42" height="28" viewBox="0 0 42 28" aria-hidden="true"><path fill="none" stroke="#000" stroke-width="4" d="M0 24h42M3 24Q21-10 39 24M12 24V11m9 13V6m9 18V11"/></svg>Vão Livre</b><a href="#obras">Obras</a><a href="#processo">Processo</a><a class="bt s" href="#contato">Falar com a equipe</a></div></nav>
+<svg class="cena" viewBox="0 0 1440 560" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ponte estaiada sobre um rio ao entardecer">
+<defs><linearGradient id="a" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#5d7f95"/><stop offset="1" stop-color="#f3c79a"/></linearGradient><linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d9a57c"/><stop offset="1" stop-color="#27465a"/></linearGradient></defs>
+<path fill="url(#a)" d="M0 0h1440v400H0z"/><circle cx="1050" cy="330" r="62" fill="#fff0cf"/><path fill="#8d9a9d" d="m0 340 160-70 190 60 220-90 240 100 210-50 220 40 200-70v160H0Z"/><path fill="#56696f" d="m0 370 200-36 260 30 300-20 260 24 420-34v80H0Z"/>
+<path fill="url(#b)" d="M0 400h1440v160H0z"/><path stroke="#fff0cf" stroke-width="5" opacity=".7" d="M980 420h140m-170 24h190m-150 26h120m-90 28h70"/>
+<g stroke="#10181c" stroke-width="2.5" fill="none" id="cb"></g>
+<path fill="#10181c" d="M0 372h1440v20H0z"/><path fill="#ffed00" d="M0 368h1440v5H0z"/><path fill="#10181c" d="m500 470 22-430h20l22 430h-26l-6-90h-12l-6 90ZM980 470l22-430h20l22 430h-26l-6-90h-12l-6 90Z" transform="translate(-60)"/><path fill="#0a0f12" d="M430 462h84v22h-84zm480 0h84v22h-84z" transform="translate(0 4)"/>
+<path fill="#0a0f12" d="M0 560V452q120-14 220 50t200 58ZM1440 560V470q-150-10-240 90Z"/><path fill="#fff" d="M690 350h64v18h-64zM770 354h26v14h-26z"/>
+</svg>
+<header class="topo"><div class="w"><h1>Pontes que duram mais que o projeto</h1><div><p>Calculamos, construímos e inspecionamos pontes, passarelas e viadutos em todo o país.</p><a class="bt s" href="#obras">Ver obras</a></div></div></header>
+<main>
+<section class="sec" id="obras"><div class="w"><h2>Obras recentes</h2><div class="fil" id="fil"></div><div class="gr" id="gr"></div></div></section>
+<section class="sec num"><div class="w"><h2>Trinta anos sem interdições</h2><dl><div><dd>214</dd><dt>obras entregues</dt></div><div><dd>38 km</dd><dt>de tabuleiro construído</dt></div><div><dd>680 m</dd><dt>no maior vão livre</dt></div><div><dd>12</dd><dt>estados atendidos</dt></div></dl></div></section>
+<section class="sec proc" id="processo"><div class="w"><h2>Do solo ao asfalto</h2><ol><li><h3>Sondagem</h3><p>Estudamos o terreno, o rio e o tráfego antes de desenhar qualquer coisa.</p></li><li><h3>Projeto</h3><p>Comparamos pelo menos três soluções, com custo e prazo lado a lado.</p></li><li><h3>Obra</h3><p>Equipe própria, relatório semanal com fotos e visita aberta à comunidade.</p></li><li><h3>Inspeção</h3><p>Voltamos todo ano para medir desgaste, vibração e fundação.</p></li></ol></div></section>
+<section class="sec con" id="contato"><div class="w"><h2>Conte o que precisa atravessar</h2><form id="f"><input required aria-label="Nome" placeholder="Nome" autocomplete="name"><input type="email" required aria-label="E-mail" placeholder="voce@exemplo.com" autocomplete="email"><button class="bt s">Enviar</button></form><p id="ok" role="status"></p></div></section>
+</main>
+<footer><div class="w"><b>Vão Livre Engenharia</b><span>Empresa, obras e números fictícios</span><span>(31) 5555-0178</span></div></footer>
+<script>
+{const $=i=>document.getElementById(i);let c='';for(const x of[472,952])for(let i=1;i<9;i++)c+=`M${x} ${40+i*14}L${x-i*29} 372M${x} ${40+i*14}L${x+i*29} 372`;$('cb').innerHTML=`<path d="${c}"/>`;
+const o=[['Pontes','Ponte do Jatobá','Arco de concreto, 180 m de vão','<path fill="#b9d3d8" d="M0 0h400v280H0z"/><path fill="#6f9a7a" d="m0 170 110-60 120 50 170-70v190H0Z"/><path fill="#3f7f8c" d="M0 220h400v60H0z"/><path fill="none" stroke="#fff" stroke-width="16" d="M40 232Q200 20 360 232"/><path stroke="#fff" stroke-width="7" d="M100 130v44m50-80v76m50-90v90m50-76v76m50-44v44"/><path fill="#fff" d="M0 118h400v14H0z"/><path fill="#222" d="M0 113h400v5H0z"/>'],
+['Passarelas','Passarela da Estação','Aço e madeira, para 9 mil pessoas por dia','<path fill="#e9d9c3" d="M0 0h400v280H0z"/><path fill="#c9a27c" d="M0 60h70v170H0zM330 40h70v190h-70z"/><path fill="#444" d="M0 230h400v50H0z"/><path stroke="#fff" stroke-width="4" stroke-dasharray="26 18" d="M0 256h400"/><path fill="#a33b2a" d="M20 130h360v12H20zM20 176h360v14H20z"/><path fill="none" stroke="#a33b2a" stroke-width="7" d="m24 180 44-44 44 44 44-44 44 44 44-44 44 44 44-44 44 44"/><path fill="#7a2a1e" d="M44 190h16v44H44zm296 0h16v44h-16z"/><g fill="#111"><circle cx="150" cy="118" r="6"/><path d="M144 126h12v18h-12zM234 126h12v18h-12z"/><circle cx="240" cy="118" r="6"/></g>'],
+['Viadutos','Viaduto Serra Azul','Doze pilares, o mais alto com 74 m','<path fill="#dfe7ea" d="M0 0h400v280H0z"/><path fill="#8fa9b5" d="m0 130 90-80 100 90 90-100 120 110v130H0Z"/><path fill="#48636f" d="m0 230 120-50 130 60 150-50v90H0Z"/><path fill="#f7f7f7" d="M50 120h20v120H50zm90 0h20v98h-20zm90 0h20v126h-20zm90 0h20v96h-20z"/><path fill="#b5bfc3" d="M62 120h8v120h-8zm90 0h8v98h-8zm90 0h8v126h-8zm90 0h8v96h-8z"/><path fill="#fff" d="M0 104h400v18H0z"/><path fill="#222" d="M0 98h400v6H0z"/>'],
+['Pontes','Ponte Rio Manso','Estrutura metálica montada em 21 dias','<path fill="#f0c987" d="M0 0h400v280H0z"/><circle cx="90" cy="80" r="34" fill="#fff3d6"/><path fill="#8a6a4a" d="m0 190 140-60 130 50 130-40v140H0Z"/><path fill="#35525c" d="M0 220h400v60H0z"/><path fill="#1b1b1b" d="M0 166h400v12H0z"/><path fill="none" stroke="#1b1b1b" stroke-width="8" d="M40 168 90 90h220l50 78M90 90l45 78 45-78 45 78 45-78 40 78"/><path fill="#1b1b1b" d="M30 178h22v60H30zm318 0h22v60h-22z"/>'],
+['Passarelas','Caminho do Mangue','Trilha suspensa de 640 m, sem corte de árvores','<path fill="#cfe0cf" d="M0 0h400v280H0z"/><path fill="#7fa583" d="M0 60q60-50 120 0t130-10 150 10v110H0Z"/><path fill="#2f5d45" d="M0 200h400v80H0z"/><g stroke="#4a3524" stroke-width="6" fill="none"><path d="M80 90v120m0-20-24 30m24-30 24 30M300 80v130m0-20-24 30m24-30 24 30"/></g><path fill="#c98d4e" d="M0 176q200-40 400 0v14q-200-40-400 0Z"/><path fill="none" stroke="#7b4f26" stroke-width="4" d="M0 150q200-40 400 0M40 146v34m80-46v34m80-38v34m80-30v34m80-22v34"/>']];
+const fs=['Todas','Pontes','Passarelas','Viadutos'],ver=f=>{$('gr').innerHTML=o.filter(x=>f=='Todas'||x[0]==f).map(x=>`<article><svg viewBox="0 0 400 280" aria-hidden="true">${x[3]}</svg><h3>${x[1]}</h3><p>${x[2]}</p></article>`).join('')+'<div class="promo"><h3>Sua ponte precisa de inspeção?</h3><p style="margin-top:12px">Laudo em 15 dias.</p><a class="bt" href="#contato">Pedir laudo</a></div>';for(const b of $('fil').children)b.setAttribute('aria-pressed',b.textContent==f)};
+$('fil').innerHTML=fs.map(f=>`<button>${f}</button>`).join('');$('fil').onclick=e=>{if(e.target.matches('button'))ver(e.target.textContent)};ver('Todas');
+$('f').onsubmit=e=>{e.preventDefault();$('ok').textContent='Formulário de exemplo: nada foi enviado.'}}
+</script>
+</body></html>

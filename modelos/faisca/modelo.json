@@ -1,0 +1,10 @@
+{
+  "nome": "Faísca",
+  "categoria": "monitoring",
+  "descricao": "Monitor de banco de dados em preto e amarelo, com consultas lentas abertas em código e carga por segundo.",
+  "design": "clickhouse",
+  "tom": "escuro",
+  "cores": ["#0a0a0a", "#faff69", "#1a1a1a", "#ef4444"],
+  "fontes": ["Inter", "JetBrains Mono"],
+  "tags": ["banco de dados", "SQL", "consultas", "desempenho", "dashboard", "tempo real", "devops", "amarelo", "preto", "código"]
+}

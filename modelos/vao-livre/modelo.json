@@ -1,0 +1,10 @@
+{
+  "nome": "Vão Livre",
+  "categoria": "institucional",
+  "descricao": "Site de engenharia com imagem de obra na largura toda, cantos retos e galeria de projetos com filtro.",
+  "design": "renault",
+  "tom": "claro",
+  "cores": ["#ffed00", "#000000", "#ffffff", "#f7f7f7"],
+  "fontes": ["Hanken Grotesk"],
+  "tags": ["empresa", "engenharia", "construção", "arquitetura", "indústria", "amarelo", "preto", "projetos", "cantos retos", "contraste"]
+}

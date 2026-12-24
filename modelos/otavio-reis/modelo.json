@@ -1,0 +1,10 @@
+{
+  "nome": "Otávio Reis",
+  "categoria": "portfolio",
+  "descricao": "Portfólio de programador em texto puro: um só tamanho de letra, caixas finas e diagramas de caracteres.",
+  "design": "planetscale",
+  "tom": "claro",
+  "cores": ["#fafafa", "#414141", "#0b6ec5", "#f35815"],
+  "fontes": ["JetBrains Mono"],
+  "tags": ["programador", "desenvolvedor", "currículo", "minimalista", "terminal", "monoespaçada", "texto", "simples", "leve"]
+}

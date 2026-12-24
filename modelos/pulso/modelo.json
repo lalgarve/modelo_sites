@@ -1,0 +1,10 @@
+{
+  "nome": "Pulso",
+  "categoria": "monitoring",
+  "descricao": "Monitor de sites em branco e preto, com situação de cada endereço, tempo de resposta por cidade e últimas publicações.",
+  "design": "vercel",
+  "tom": "claro",
+  "cores": ["#ffffff", "#171717", "#0070f3", "#50e3c2"],
+  "fontes": ["Geist", "JetBrains Mono"],
+  "tags": ["sites", "uptime", "status", "no ar", "deploy", "desempenho", "minimalista", "preto e branco", "desenvolvedor", "tempo de resposta"]
+}

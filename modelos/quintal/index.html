@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quintal</title>
+<link rel="stylesheet" href="../../fontes/fontes.css">
+<style>
+:root{--i:#6161ff;--t:#323338;--c:#535768;--fio:#dddfeb;--n:#f0f3ff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--t);font:400 15px/1.5 Poppins,system-ui,sans-serif}
+h1,h2,h3,p{margin:0;font-weight:600;letter-spacing:-.02em}p{font-weight:400;letter-spacing:0}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid #0073ea;outline-offset:2px}
+.app{display:grid;grid-template-columns:232px 1fr;min-height:100vh}
+aside{background:var(--n);padding:20px 12px}aside b{display:flex;align-items:center;gap:10px;font-size:20px;font-weight:600;letter-spacing:-.03em;padding:0 8px 22px}
+aside a{display:flex;align-items:center;gap:12px;min-height:44px;padding:0 12px;border-radius:8px;color:var(--c);text-decoration:none}aside a:hover{background:#fff}aside a[aria-current]{background:#dbdbff;color:var(--t);font-weight:500}aside i{width:12px;height:12px;border-radius:4px}
+aside p{margin:24px 12px 6px;font-size:14px;color:var(--c)}
+main{padding:28px clamp(16px,2.6vw,36px) 48px}
+.cab{display:flex;flex-wrap:wrap;align-items:center;gap:16px}.cab h1{font-size:36px;line-height:1.15}.cab div:first-child{margin-right:auto}.cab p{color:var(--c)}
+.gente{display:flex}.gente span,.av{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;border:2px solid #fff;font-size:13px;font-weight:500;margin-left:-8px}
+.bt{min-height:46px;padding:0 24px;border:0;border-radius:40px;background:var(--i);color:#fff;font-weight:500;cursor:pointer}.bt:active{background:#5555df}
+.res{display:grid;grid-template-columns:1fr auto;gap:8px 24px;background:#fcd0f8;border-radius:24px;padding:22px 26px;margin:24px 0;align-items:center}.res h2{font-size:24px}.res>strong{font-size:40px;font-weight:600;letter-spacing:-.04em;line-height:1}
+.pr{grid-column:1/-1;display:flex;height:14px;border-radius:7px;overflow:hidden;background:#fff}.pr i{transition:width .3s}
+.fer{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:18px}.ab{display:flex;border-bottom:1px solid var(--fio);margin-right:auto}.ab button{border:0;border-bottom:3px solid transparent;background:none;min-height:44px;padding:0 16px;cursor:pointer}.ab button[aria-pressed=true]{border-color:var(--i);font-weight:500}
+.fer input,.fer select{height:44px;border:1px solid #b9bccb;border-radius:8px;padding:0 14px;background:#fff;font-size:16px}
+.qd{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;align-items:start}.col{background:var(--n);border-radius:16px;padding:10px;min-height:200px}.col h3{border-radius:10px;padding:9px 14px;font-size:15px;display:flex;justify-content:space-between}
+.ct{background:#fff;border-radius:12px;padding:14px;margin-top:10px;box-shadow:0 2px 6px #6161ff1c}.ct b{display:block;font-weight:500;line-height:1.35}.ct small{font-size:13px;color:var(--c)}.pe{display:flex;align-items:center;gap:8px;margin-top:12px}.pe .av{margin:0;width:32px;height:32px;border:0}.pe small{margin-right:auto}.pe button{min-height:36px;border:1px solid var(--fio);background:#fff;border-radius:8px;padding:0 12px;cursor:pointer;font-size:13px}
+.vz{padding:22px 10px;color:var(--c);font-size:14px}
+table{width:100%;border-collapse:separate;border-spacing:0;border:1px solid var(--fio);border-radius:12px;overflow:hidden}th{font-weight:500;text-align:left;color:var(--c)}th,td{padding:0 14px;height:46px;border-top:1px solid var(--fio)}tr:first-child th{border:0}td.s{padding:0;width:150px}td.s button{width:100%;height:46px;border:0;cursor:pointer;font-weight:500}
+dialog{border:0;border-radius:24px;padding:28px;width:min(420px,92vw);color:var(--t);box-shadow:0 20px 60px #32333855}dialog::backdrop{background:#32333899}dialog label{display:block;margin-top:16px;font-size:14px}dialog input,dialog select{display:block;width:100%;height:46px;margin-top:4px;border:1px solid #b9bccb;border-radius:8px;padding:0 12px;font-size:16px;background:#fff}dialog div{display:flex;gap:10px;margin-top:22px}.lk{border:0;background:none;padding:0 14px;cursor:pointer}
+@media(max-width:1000px){.app{display:block}aside{display:flex;align-items:center;gap:4px;padding:10px 16px;overflow-x:auto}aside b{padding:0 14px 0 0}aside a,aside b{flex:none}aside p{display:none}.qd{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.cab h1{font-size:29px}.gente{display:none}.qd{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-16px;padding-inline:16px;scroll-padding:16px}.col{flex:0 0 82%;scroll-snap-align:start}.res{padding:18px}.res h2{font-size:20px}.res>strong{font-size:32px}.ab{width:100%}.fer input,.fer select{flex:1}th:nth-child(2),td:nth-child(2),th:nth-child(3),td:nth-child(3){display:none}td.s{width:122px}.cab .bt{width:100%}}
+@media(prefers-reduced-motion:reduce){.pr i{transition:none}}
+</style>
+</head>
+<body><div class="app">
+<aside><b><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="13" height="18" rx="4" fill="#6161ff"/><rect x="16" width="13" height="11" rx="4" fill="#ffcc00"/><rect x="16" y="14" width="13" height="16" rx="4" fill="#ff7575"/><rect y="21" width="13" height="9" rx="4" fill="#3ac9ff"/></svg>Quintal</b><a href="#" aria-current="page"><i style="background:#6161ff"></i>Festival</a><a href="#"><i style="background:#fdab3d"></i>Oficinas</a><a href="#"><i style="background:#3ac9ff"></i>Divulgação</a><p>Arquivo</p><a href="#"><i style="background:#cacbcd"></i>Edição 2025</a></aside>
+<main><div class="cab"><div><h1>Festival de Verão</h1><p>De 23 a 25 de janeiro, Praça do Coreto</p></div><div class="gente" id="ge" aria-label="Equipe"></div><button class="bt" id="nv">Nova tarefa</button></div>
+<section class="res"><h2 id="fr"></h2><strong id="pc"></strong><div class="pr" id="pr"></div></section>
+<div class="fer"><div class="ab" id="ab"><button data-v="q">Quadro</button><button data-v="t">Tabela</button></div><input id="q" type="search" placeholder="Buscar tarefa" aria-label="Buscar tarefa"><select id="p" aria-label="Pessoa"><option value="">Toda a equipe</option></select></div>
+<div id="vw"></div></main></div>
+<dialog id="dg" aria-labelledby="dt"><form method="dialog" id="fm"><h2 id="dt">Nova tarefa</h2><label>O que precisa ser feito<input id="nt" required maxlength="80"></label><label>Responsável<select id="np"></select></label><div><button class="bt" value="ok">Criar tarefa</button><button class="lk" type="button" id="cx">Cancelar</button></div></form></dialog>
+<script>
+{const $=i=>document.getElementById(i),esc=t=>t.replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`),S=[['A fazer','#cacbcd','#323338'],['Em andamento','#fdab3d','#323338'],['Travada','#ff7575','#323338'],['Pronta','#2a5c4e','#fff']],G={'Ana':'#dbdbff','Beto':'#92c2f4','Célia':'#ffcc00','Duda':'#fcd0f8'};
+const t=[['Alugar palco e cobertura','Beto','8 jan',3],['Confirmar as sete bandas','Ana','9 jan',1],['Licença da prefeitura','Célia','10 jan',2],['Cartaz e ingressos','Duda','12 jan',3],['Banheiros químicos','Beto','14 jan',1],['Chamar voluntários','Ana','15 jan',0],['Barracas de comida','Célia','16 jan',1],['Passagem de som','Beto','22 jan',0],['Seguro do evento','Célia','7 jan',3]].map((x,i)=>({id:i,n:x[0],p:x[1],d:x[2],s:x[3]}));let v='q';
+const n=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase(),av=p=>`<span class="av" style="background:${G[p]}" title="${p}">${p.slice(0,2)}</span>`;
+const ver=()=>{const l=t.filter(x=>n(x.n).includes(n($('q').value.trim()))&&(!$('p').value||x.p==$('p').value)),k=t.filter(x=>x.s==3).length;
+$('fr').textContent=k==t.length?'Tudo pronto para o festival':`${k} de ${t.length} tarefas prontas`;$('pc').textContent=Math.round(k/t.length*100)+'%';$('pr').innerHTML=[3,1,2].map(s=>`<i style="background:${S[s][1]};width:${t.filter(x=>x.s==s).length/t.length*100}%"></i>`).join('');
+for(const b of $('ab').children)b.setAttribute('aria-pressed',b.dataset.v==v);
+$('vw').innerHTML=v=='q'?`<div class="qd">${S.map((s,i)=>{const c=l.filter(x=>x.s==i);return`<section class="col"><h3 style="background:${s[1]};color:${s[2]}">${s[0]}<span>${c.length}</span></h3>${c.map(x=>`<div class="ct"><b>${esc(x.n)}</b><div class="pe">${av(x.p)}<small>${x.d}</small><button data-id="${x.id}" aria-label="Mover ${esc(x.n)} para ${S[(i+1)%4][0]}">Mover</button></div></div>`).join('')||'<div class="vz">Nenhuma tarefa aqui.</div>'}</section>`}).join('')}</div>`:`<table><tr><th>Tarefa</th><th>Pessoa</th><th>Prazo</th><th>Situação</th></tr>${l.map(x=>`<tr><td>${esc(x.n)}</td><td>${x.p}</td><td>${x.d}</td><td class="s"><button data-id="${x.id}" style="background:${S[x.s][1]};color:${S[x.s][2]}" aria-label="Situação: ${S[x.s][0]}. Mudar">${S[x.s][0]}</button></td></tr>`).join('')||'<tr><td colspan="4">Nenhuma tarefa encontrada.</td></tr>'}</table>`};
+$('vw').onclick=e=>{const b=e.target.closest('[data-id]');if(!b)return;const x=t[+b.dataset.id];x.s=(x.s+1)%4;const sx=$('vw').firstChild.scrollLeft;ver();$('vw').firstChild.scrollLeft=sx;$('vw').querySelector(`[data-id="${x.id}"]`)?.focus({preventScroll:true})};
+$('ab').onclick=e=>{if(e.target.dataset.v){v=e.target.dataset.v;ver()}};$('q').oninput=$('p').onchange=ver;
+const op=Object.keys(G).map(p=>`<option>${p}</option>`).join('');$('p').insertAdjacentHTML('beforeend',op);$('np').innerHTML=op;$('ge').innerHTML=Object.keys(G).map(av).join('');
+$('nv').onclick=()=>{$('nt').value='';$('dg').showModal()};$('cx').onclick=()=>$('dg').close();$('fm').onsubmit=()=>{t.push({id:t.length,n:$('nt').value.trim()||'Tarefa sem nome',p:$('np').value,d:'sem prazo',s:0});ver()};ver()}
+</script>
+</body></html>

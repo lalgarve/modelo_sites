@@ -1,0 +1,10 @@
+{
+  "nome": "Marina Duarte",
+  "categoria": "portfolio",
+  "descricao": "Portfólio de arquiteta com desenhos de casas em blocos de vidro, troca de planta para fachada e botões brilhantes.",
+  "design": "sketch",
+  "tom": "claro",
+  "cores": ["#f5f5f5", "#000000", "#ffd9a8", "#c9d8ff"],
+  "fontes": ["Fraunces", "Inter"],
+  "tags": ["arquitetura", "casas", "projetos", "desenho", "planta", "elegante", "cinza", "serifa", "blocos", "interiores"]
+}
