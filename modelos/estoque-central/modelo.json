@@ -1,0 +1,10 @@
+{
+  "nome": "Estoque Central",
+  "categoria": "admin",
+  "descricao": "Painel de pedidos com menu lateral, indicadores, gráfico semanal e tabela com busca, filtro e ordenação.",
+  "design": "ibm",
+  "tom": "claro",
+  "cores": ["#0f62fe", "#161616", "#f4f4f4", "#24a148"],
+  "fontes": ["IBM Plex Sans"],
+  "tags": ["dashboard", "painel", "tabela", "gráfico", "pedidos", "vendas", "gestão", "azul", "corporativo", "backoffice"]
+}

@@ -1,0 +1,10 @@
+{
+  "nome": "Raiz Solar",
+  "categoria": "institucional",
+  "descricao": "Site de empresa com título enorme, simulador de economia na primeira tela e blocos de prova logo abaixo.",
+  "design": "wise",
+  "tom": "claro",
+  "cores": ["#9fe870", "#0e0f0c", "#e8ebe6", "#ffc091"],
+  "fontes": ["Inter"],
+  "tags": ["empresa", "serviços", "energia", "verde", "simulador", "formulário", "perguntas frequentes", "arredondado", "landing page"]
+}

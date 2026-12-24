@@ -1,0 +1,10 @@
+{
+  "nome": "Vigia",
+  "categoria": "monitoring",
+  "descricao": "Central de monitoramento escura com latência ao vivo, disponibilidade por serviço, incidentes e registros.",
+  "design": "sentry",
+  "tom": "escuro",
+  "cores": ["#1f1633", "#c2ef4e", "#fa7faa", "#6a5fc1"],
+  "fontes": ["Rubik", "JetBrains Mono"],
+  "tags": ["dashboard", "monitoramento", "status", "alertas", "logs", "servidores", "tempo real", "gráfico", "roxo", "devops", "uptime"]
+}

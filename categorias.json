@@ -1,0 +1,7 @@
+[
+  { "id": "institucional", "nome": "Institucional", "sinonimos": ["empresa", "corporativo", "negócio"] },
+  { "id": "blog", "nome": "Blog", "sinonimos": ["revista", "artigos", "notícias"] },
+  { "id": "portfolio", "nome": "Portfólio", "sinonimos": ["trabalhos", "projetos"] },
+  { "id": "admin", "nome": "Admin panel", "sinonimos": ["painel", "administrativo", "administração", "dashboard"] },
+  { "id": "monitoring", "nome": "Monitoring", "sinonimos": ["monitoramento", "observabilidade", "dashboard", "painel"] }
+]

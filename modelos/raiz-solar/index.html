@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Raiz Solar</title>
+<link rel="stylesheet" href="../../fontes/fontes.css">
+<style>
+:root{--lima:#9fe870;--lima2:#cdffad;--palida:#e2f6d5;--tinta:#0e0f0c;--mata:#163300;--texto:#454745;--salvia:#e8ebe6;--pessego:#ffc091}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;font:400 16px/1.5 Inter,system-ui,sans-serif;color:var(--tinta);background:#fff}
+a{color:inherit}h1,h2,h3,p{margin:0}
+.w{max-width:1240px;margin:auto;padding-inline:clamp(16px,4vw,40px)}
+h1,h2{font-weight:900;letter-spacing:-.035em;line-height:.94;text-wrap:balance}
+h1{font-size:clamp(50px,7.6vw,108px)}h2{font-size:clamp(38px,5vw,64px)}
+h3{font-size:24px;font-weight:600;letter-spacing:-.02em;line-height:1.25}
+.bt{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 24px;border:0;border-radius:24px;background:var(--lima);color:var(--tinta);font:600 16px/1.5 Inter,sans-serif;text-decoration:none;cursor:pointer}
+.bt:hover{background:var(--lima2)}
+:focus-visible{outline:3px solid var(--mata);outline-offset:3px}
+nav .w{display:flex;align-items:center;gap:28px;height:76px}
+.marca{display:flex;align-items:center;gap:10px;font-weight:900;font-size:22px;letter-spacing:-.04em;text-decoration:none;margin-right:auto}
+.links{display:flex;gap:26px}.links a{font-size:14px;font-weight:600;text-decoration:none}.links a:hover{text-decoration:underline}
+#m{display:none}
+.topo{background:var(--salvia);overflow:hidden}
+.topo .w{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:center;padding-top:64px;padding-bottom:0}
+.topo p{font-size:20px;max-width:30em;margin-top:28px;color:var(--texto)}
+.sim{background:#fff;border:1px solid var(--tinta);border-radius:24px;padding:28px}
+.sim label{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:14px;font-weight:600}
+.sim output{font-size:32px;font-weight:600;letter-spacing:-.03em;white-space:nowrap}
+input[type=range]{width:100%;height:32px;margin:12px 0 18px;accent-color:var(--mata)}
+.sim dl{margin:0 0 20px;border-top:1px solid #d5d9d2}
+.sim dl div{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid #d5d9d2}
+.sim dd{margin:0;font-weight:600;text-align:right}.sim dt{color:var(--texto)}
+.sim .bt{width:100%}.sim small{display:block;margin-top:12px;font-size:13px;color:var(--texto)}
+.cena{display:block;width:100%;height:clamp(150px,21vw,300px);margin-top:32px}
+.sec{padding-block:clamp(64px,8vw,112px)}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}
+.nums div,.passos li{border-radius:24px;padding:28px}
+.nums b{display:block;font-size:clamp(44px,5.4vw,76px);font-weight:900;letter-spacing:-.05em;line-height:1}
+.nums div:nth-child(1){background:var(--palida)}.nums div:nth-child(2){background:var(--tinta);color:var(--lima)}.nums div:nth-child(3){background:var(--pessego)}
+.nums span{display:block;margin-top:36px;font-size:17px}
+.como{background:var(--tinta);color:#fff}.como h2{color:var(--lima)}
+.passos{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.passos li{background:#20221d}.passos p{margin-top:10px;color:#c9ccc5}.passos svg{display:block;margin-bottom:40px}
+.faq .w{display:grid;grid-template-columns:1fr 1.5fr;gap:48px}
+details{border-bottom:1px solid #c9cec5}summary{cursor:pointer;font-weight:600;font-size:20px;padding:20px 40px 20px 0;list-style:none;position:relative}
+summary::-webkit-details-marker{display:none}summary::after{content:"+";position:absolute;right:4px;top:14px;font-size:28px;font-weight:400}
+details[open] summary::after{content:"–"}details p{padding:0 40px 22px 0;color:var(--texto)}
+.fim{background:var(--salvia)}.fim form{display:flex;gap:12px;margin-top:32px;max-width:620px}
+.fim input{flex:1;height:52px;border:1px solid var(--tinta);border-radius:12px;padding:0 16px;font:inherit;background:#fff}
+#ok{margin-top:14px;font-weight:600;min-height:24px}
+footer{background:var(--tinta);color:#c9ccc5;font-size:14px}footer .w{display:flex;flex-wrap:wrap;gap:12px 32px;padding-block:36px}footer b{color:var(--lima);margin-right:auto}
+@media(max-width:1000px){.topo .w{grid-template-columns:1fr;gap:36px;padding-top:44px}.passos{grid-template-columns:1fr 1fr}.passos svg{margin-bottom:24px}}
+@media(max-width:760px){#m{display:block;width:44px;height:44px;border:0;border-radius:50%;background:var(--salvia);cursor:pointer}nav .bt{display:none}
+.links{display:none;position:absolute;z-index:2;top:68px;left:16px;right:16px;flex-direction:column;gap:0;background:#fff;border:1px solid var(--tinta);border-radius:24px;padding:12px 24px}.links.on{display:flex}.links a{padding:12px 0;font-size:16px}
+.nums,.faq .w{grid-template-columns:1fr}.nums span{margin-top:14px}.faq .w{gap:20px}.topo p{font-size:18px;margin-top:20px}}
+@media(max-width:520px){.passos{grid-template-columns:1fr}.fim form{flex-direction:column}.fim input{flex:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav><div class="w">
+  <a class="marca" href="#"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="15" fill="#9fe870"/><path d="M15 25V13m0 5c-5 0-7-3-7-7 5 0 7 3 7 7Zm0-4c0-4 2-7 7-7 0 5-3 7-7 7Z" fill="#163300" stroke="#163300" stroke-width="1.6"/></svg>Raiz Solar</a>
+  <div class="links" id="menu"><a href="#numeros">Resultados</a><a href="#como">Como funciona</a><a href="#duvidas">Dúvidas</a><a href="#contato">Contato</a></div>
+  <a class="bt" href="#contato">Pedir visita</a>
+  <button id="m" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><svg width="18" height="12" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M0 1h18M0 6h18M0 11h18"/></svg></button>
+</div></nav>
+<header class="topo">
+  <div class="w">
+    <div><h1>Seu telhado paga a conta de luz</h1><p>Projetamos, instalamos e cuidamos dos painéis solares da sua casa ou empresa. Você acompanha a economia todo mês.</p></div>
+    <div class="sim">
+      <label for="conta">Sua conta de luz hoje <output id="v" for="conta"></output></label>
+      <input type="range" id="conta" min="150" max="3000" step="50" value="600">
+      <dl><div><dt>Conta depois da instalação</dt><dd id="depois"></dd></div><div><dt>Economia em um ano</dt><dd id="ano"></dd></div><div><dt>Painéis no telhado</dt><dd id="pn"></dd></div></dl>
+      <a class="bt" href="#contato">Quero esse resultado</a>
+      <small>Simulação de exemplo. O valor real depende da visita técnica.</small>
+    </div>
+  </div>
+  <svg class="cena" viewBox="0 0 1440 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <circle cx="1120" cy="150" r="104" fill="#ffc091"/>
+    <path d="M0 210q180-90 380-40t420-10 640 20v120H0Z" fill="#cfe3c0"/>
+    <path d="M0 250q260-60 560-20t880-20v90H0Z" fill="#9fc98a"/>
+    <path d="M250 300V176h400v124Z" fill="#fff"/><path d="M210 186 300 74h340l70 112Z" fill="#163300"/>
+    <g fill="#38c8ff" stroke="#fff" stroke-width="3"><path d="m318 92-34 40h66l24-40Zm62 0-24 40h66l12-40Zm60 0-12 40h66V92Zm60 0v40h66l-14-40Z"/><path d="m280 138-32 38h74l24-38Zm72 0-24 38h74l14-38Zm70 0-14 38h74l4-38Zm70 0-4 38h76l-6-38Z"/></g>
+    <path d="M300 214h70v50h-70Zm110 0h70v50h-70Z" fill="#ffd11a"/><path d="M540 208h60v92h-60Z" fill="#2ead4b"/>
+    <path d="M860 300V206h270v94Z" fill="#e2f6d5"/><path d="m836 214 160-96 160 96Z" fill="#0e0f0c"/><path d="m1000 126 118 70h-60l-88-52Z" fill="#38c8ff" stroke="#fff" stroke-width="3"/><path d="M900 236h52v40h-52Zm150 0h48v64h-48Z" fill="#163300"/>
+    <g fill="#054d28"><path d="M120 300v-70h12v70Z"/><circle cx="126" cy="196" r="50"/><path d="M1290 300v-60h12v60Z"/><circle cx="1296" cy="206" r="58"/></g><g fill="#2ead4b"><path d="M126 146a50 50 0 0 0 0 100 70 70 0 0 1 0-100M1296 148a58 58 0 0 0 0 116 84 84 0 0 1 0-116"/></g>
+  </svg>
+</header>
+<main>
+<section class="sec" id="numeros"><div class="w"><h2>Quem instalou não voltou atrás</h2>
+  <div class="nums"><div><b>1.840</b><span>telhados gerando energia em 37 cidades</span></div><div><b>92%</b><span>de redução média na conta de luz residencial</span></div><div><b>25 anos</b><span>de garantia de geração, por escrito no contrato</span></div></div></div></section>
+<section class="sec como" id="como"><div class="w"><h2>Da visita à economia em 45 dias</h2>
+  <ol class="passos">
+    <li><svg width="44" height="44" fill="none" stroke="#9fe870" stroke-width="3" aria-hidden="true"><path d="M4 22 22 6l18 16M9 18v21h26V18"/></svg><h3>Visita</h3><p>Medimos o telhado, a sombra e o seu consumo.</p></li>
+    <li><svg width="44" height="44" fill="none" stroke="#9fe870" stroke-width="3" aria-hidden="true"><path d="M9 4h18l8 8v28H9ZM16 20h12M16 28h12"/></svg><h3>Projeto</h3><p>Você recebe o preço fechado e a economia prevista.</p></li>
+    <li><svg width="44" height="44" fill="none" stroke="#9fe870" stroke-width="3" aria-hidden="true"><path d="M10 8h28l-6 28H4ZM24 8l-6 28M7 22h28"/></svg><h3>Instalação</h3><p>Nossa equipe conclui a obra em até três dias.</p></li>
+    <li><svg width="44" height="44" fill="none" stroke="#9fe870" stroke-width="3" aria-hidden="true"><path d="M4 38h36M8 30l9-10 8 6L38 8M28 8h10v10"/></svg><h3>Acompanhamento</h3><p>Avisamos se algum painel render menos do que deveria.</p></li>
+  </ol></div></section>
+<section class="sec faq" id="duvidas"><div class="w"><h2>Antes de decidir</h2><div>
+  <details open><summary>Funciona em dia nublado?</summary><p>Sim, com geração menor. O projeto já considera os meses de menos sol, e a energia que sobra vira crédito na sua conta.</p></details>
+  <details><summary>Preciso trocar o telhado?</summary><p>Na maioria dos casos, não. A visita técnica avalia a estrutura e, se houver reparo a fazer, ele entra no orçamento.</p></details>
+  <details><summary>Posso levar os painéis se eu me mudar?</summary><p>Pode. Fazemos a retirada e a nova instalação com um projeto atualizado para o outro endereço.</p></details>
+</div></div></section>
+<section class="sec fim" id="contato"><div class="w"><h2>Marque uma visita sem custo</h2>
+  <form id="f"><input type="email" required aria-label="Seu e-mail" placeholder="voce@exemplo.com" autocomplete="email"><button class="bt">Pedir visita</button></form><p id="ok" role="status"></p></div></section>
+</main>
+<footer><div class="w"><b>Raiz Solar</b><span>Empresa e números fictícios</span><span>(11) 5555-0142</span><span>contato@raizsolar.example</span></div></footer>
+<script>
+{const $=i=>document.getElementById(i),r=n=>n.toLocaleString('pt-BR',{style:'currency',currency:'BRL',maximumFractionDigits:0});
+const calc=()=>{const c=+$('conta').value,d=Math.max(50,c*.08);$('v').textContent=r(c);$('depois').textContent=r(d);$('ano').textContent=r((c-d)*12);$('pn').textContent=Math.ceil(c/60)};
+$('conta').oninput=calc;calc();
+$('m').onclick=()=>$('m').setAttribute('aria-expanded',$('menu').classList.toggle('on'));
+$('menu').onclick=()=>{$('menu').classList.remove('on');$('m').setAttribute('aria-expanded',false)};
+$('f').onsubmit=e=>{e.preventDefault();$('ok').textContent='Formulário de exemplo: nada foi enviado.'}}
+</script>
+</body></html>
