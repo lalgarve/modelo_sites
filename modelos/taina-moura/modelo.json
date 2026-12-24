@@ -1,0 +1,10 @@
+{
+  "nome": "Tainá Moura",
+  "categoria": "portfolio",
+  "descricao": "Portfólio de designer com tipografia leve e um bloco de cor pastel inteiro para cada projeto.",
+  "design": "figma",
+  "tom": "claro",
+  "cores": ["#dceeb1", "#c5b0f4", "#f3c9b6", "#1f1d3d"],
+  "fontes": ["Figtree", "JetBrains Mono"],
+  "tags": ["designer", "criativo", "projetos", "colorido", "pastel", "freelancer", "currículo", "estúdio"]
+}

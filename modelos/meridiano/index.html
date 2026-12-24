@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Meridiano</title>
+<link rel="stylesheet" href="../../fontes/fontes.css">
+<style>
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:#000;font:400 17px/1.45 Inter,Helvetica,Arial,sans-serif}
+a{color:inherit;text-decoration:none}h1,h2,h3,p,figure{margin:0}
+.w{max-width:1280px;margin:auto;padding-inline:clamp(16px,3vw,32px)}
+h1,h2,h3{font-family:"Playfair Display","Times New Roman",serif;font-weight:400;text-wrap:balance}
+a:hover h1,a:hover h2,a:hover h3{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.14em}
+:focus-visible{outline:3px solid #057dbc;outline-offset:3px}
+svg.arte{display:block;width:100%;height:auto}
+.barra{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding-block:14px;font-size:14px}
+.logo{font:400 clamp(34px,5vw,60px)/1 "Playfair Display",serif;letter-spacing:-.03em}
+.barra .bt{justify-self:end}
+.bt{background:#000;color:#fff;border:2px solid #000;border-radius:0;font:700 15px/20px Inter,sans-serif;padding:10px 18px;min-height:44px;cursor:pointer}
+.bt:hover{background:#fff;color:#000}
+.sec{border-block:1px solid #000;overflow-x:auto}.sec .w{display:flex;gap:6px 30px;justify-content:center;width:max-content;min-width:100%}
+.sec button{background:none;border:0;border-bottom:3px solid transparent;padding:12px 2px 9px;font:700 14px/20px Inter,sans-serif;cursor:pointer;color:#000}
+.sec button[aria-pressed=true]{border-color:#000}
+.cat{font-size:14px;font-weight:700;line-height:18px}.por{font-size:14px;color:#666;margin-top:12px}
+.capa{display:grid;grid-template-columns:1.45fr 1fr;gap:40px;padding-block:32px 48px;align-items:center}
+.capa h1{font-size:clamp(40px,5.2vw,72px);line-height:1;letter-spacing:-.015em;margin:14px 0 20px}
+.capa p.r{font:400 19px/1.5 "Source Serif 4",Georgia,serif}
+.corpo{display:grid;grid-template-columns:1fr 320px;gap:48px;border-top:1px solid #000;padding-block:32px 64px}
+.grade{display:grid;grid-template-columns:1fr 1fr;gap:40px 32px;align-content:start}
+.grade h2{font-size:28px;line-height:1.12;margin-top:8px}.grade .cat{margin-top:14px}
+.grade p.r{font:400 16px/1.5 "Source Serif 4",Georgia,serif;margin-top:10px}
+aside h3{font-size:32px;border-bottom:1px solid #000;padding-bottom:12px}
+aside ol{list-style:none;margin:0;padding:0;counter-reset:n}
+aside li{counter-increment:n;display:grid;grid-template-columns:44px 1fr;padding:18px 0;border-bottom:1px solid #e0e0e0;font-weight:700;line-height:1.3}
+aside li::before{content:counter(n);font:400 34px/1 "Playfair Display",serif}
+aside li a:hover{text-decoration:underline}
+.ens{background:#f5f5f5}.ens .w{display:grid;grid-template-columns:1fr 1.2fr;gap:48px;padding-block:64px;align-items:center}
+.ens h2{font-size:clamp(34px,4.2vw,56px);line-height:1.05}.ens p{font:400 19px/1.55 "Source Serif 4",serif;margin:20px 0 0;max-width:34em}
+.ens p a{color:#057dbc;text-decoration:underline}
+footer{background:#000;color:#fff;padding-block:56px 32px}
+footer form{display:flex;max-width:520px;margin:24px 0 12px}footer h2{font-size:40px;line-height:1.1}
+footer input{flex:1;border:2px solid #fff;border-radius:0;background:#000;color:#fff;font:inherit;padding:0 14px;height:48px}
+footer .bt{background:#fff;color:#000;border-color:#fff}footer .bt:hover{background:#000;color:#fff}
+footer small{display:block;margin-top:48px;border-top:1px solid #444;padding-top:20px;font-size:14px;color:#bbb}#ok{min-height:25px}
+@media(max-width:960px){.corpo{grid-template-columns:1fr}aside ol{display:grid;grid-template-columns:1fr 1fr;column-gap:32px}.capa{gap:28px;grid-template-columns:1.15fr 1fr}}
+@media(max-width:700px){.capa,.ens .w,.grade{grid-template-columns:1fr}aside ol{display:block}.sec .w{justify-content:flex-start}.barra{grid-template-columns:1fr auto}.barra time{display:none}.capa{padding-top:16px}.ens .w{gap:28px;padding-block:44px}.grade h2{font-size:30px}}
+</style>
+</head>
+<body>
+<div class="w barra"><time>Edição de verão</time><a class="logo" href="#">Meridiano</a><a class="bt" href="#assine">Assinar</a></div>
+<nav class="sec" aria-label="Seções"><div class="w" id="nav"></div></nav>
+<main>
+<a class="w capa" href="#">
+  <svg class="arte" viewBox="0 0 800 560" role="img" aria-label="Ilustração de um farol iluminando o mar à noite">
+    <defs><linearGradient id="n" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#0b1f3f"/><stop offset="1" stop-color="#28618a"/></linearGradient><clipPath id="t"><path d="M548 176h64l30 270H518Z"/></clipPath></defs>
+    <path fill="url(#n)" d="M0 0h800v560H0z"/><circle cx="150" cy="120" r="46" fill="#f7e6b5"/><circle cx="170" cy="108" r="42" fill="#123055"/>
+    <g fill="#fff"><circle cx="300" cy="70" r="2.5"/><circle cx="380" cy="170" r="2"/><circle cx="70" cy="230" r="2"/><circle cx="470" cy="60" r="3"/><circle cx="700" cy="80" r="2.5"/><circle cx="250" cy="200" r="2"/></g>
+    <path d="M580 140 0 210v150Z" fill="#f7e6b5" opacity=".55"/><path d="m580 140 220-34v64Z" fill="#f7e6b5" opacity=".35"/>
+    <path d="M0 400q130-30 260 0t270 0 270 0v160H0Z" fill="#174a70"/><path d="M0 448q130-26 260 0t270 0 270 0v112H0Z" fill="#0f3352"/>
+    <path d="M430 480q40-60 150-66t220 60v86H420Z" fill="#0a1420"/>
+    <g clip-path="url(#t)"><path fill="#f4efe6" d="M500 170h160v290H500z"/><path fill="#d8432f" d="M500 220h160v52H500zm0 104h160v52H500zm0 104h160v40H500z"/><path fill="#000" opacity=".22" d="M592 170h80v290h-80z"/></g>
+    <path d="M536 166h88v14h-88Z" fill="#0a1420"/><path d="M554 116h52v50h-52Z" fill="#fff3c4"/><path d="M546 116q34-44 68 0Z" fill="#d8432f"/><path d="M560 116v50m20-50v50m20-50v50" stroke="#0a1420" stroke-width="4"/>
+    <path d="M150 424h110l-22 30h-68Z" fill="#0a1420"/><path d="M200 340v84h-44Zm8 14v70h40Z" fill="#f4efe6"/>
+  </svg>
+  <div><div class="cat">Reportagem</div><h1>O último faroleiro ainda sobe 214 degraus por noite</h1><p class="r">A luz foi automatizada há doze anos. Ele continua indo, e os pescadores da vila dizem que sabem a diferença.</p><p class="por">Por Dalva Pinheiro · 18 min de leitura</p></div>
+</a>
+<div class="w corpo"><section class="grade" id="lista" aria-live="polite"></section>
+<aside><h3>Mais lidas</h3><ol><li><a href="#">Por que o pão da sua avó crescia mais</a></li><li><a href="#">A cidade que desligou os semáforos por um mês</a></li><li><a href="#">Como se escuta uma floresta inteira</a></li><li><a href="#">O mapa que errou de propósito</a></li></ol></aside></div>
+<section class="ens"><div class="w"><h2>“Medimos o tempo para controlar o trabalho. Depois esquecemos quem mandava em quem.”</h2><div><p>No ensaio do mês, Ícaro Bastos percorre três séculos de relógios de fábrica para entender por que ainda sentimos culpa ao descansar. <a href="#">Leia o ensaio completo</a>.</p></div></div></section>
+</main>
+<footer id="assine"><div class="w"><h2>Uma boa história todo domingo</h2><form id="f"><input type="email" required aria-label="Seu e-mail" placeholder="voce@exemplo.com"><button class="bt">Receber</button></form><div id="ok" role="status"></div><small>Meridiano é uma publicação fictícia. Matérias, nomes e ilustrações são exemplos.</small></div></footer>
+<script>
+{const arte={
+rua:'<path fill="#f2b93b" d="M0 0h400v260H0z"/><path fill="#d8432f" d="M20 70h90v190H20zM300 40h80v220h-80z"/><path fill="#8d2418" d="M80 70h30v190H80zM352 40h28v220h-28z"/><path fill="#f7e6b5" d="M34 90h16v24H34zm28 0h12v24H62zm-28 46h16v24H34zm28 0h12v24H62zM314 64h14v22h-14zm0 44h14v22h-14zm0 44h14v22h-14z"/><path fill="#2b2b2b" d="M110 260 180 120h46l74 140z"/><path stroke="#fff" stroke-width="5" stroke-dasharray="18 14" d="M203 130v130"/><circle cx="160" cy="196" r="13" fill="none" stroke="#fff" stroke-width="4"/><circle cx="202" cy="196" r="13" fill="none" stroke="#fff" stroke-width="4"/><path d="m160 196 14-26h20l8 26m-28-26 10 26 14-26" fill="none" stroke="#fff" stroke-width="4"/>',
+mata:'<path fill="#cfe3d2" d="M0 0h400v260H0z"/><circle cx="300" cy="70" r="36" fill="#f7e6b5"/><path fill="#7fb08c" d="m0 170 70-90 60 80 70-110 80 110 50-60 70 80v80H0z"/><path fill="#1f5b3c" d="m0 220 50-80 50 80 40-100 60 100 40-70 50 70 40-90 70 90v40H0z"/><path fill="none" stroke="#000" stroke-width="4" d="M200 260V150m-22-18a30 30 0 0 1 44 0m-60-16a54 54 0 0 1 76 0"/><circle cx="200" cy="148" r="9"/>',
+pao:'<path fill="#28618a" d="M0 0h400v260H0z"/><path fill="#f4efe6" d="M0 200h400v60H0z"/><path fill="#c97b35" d="M80 206q-14-112 120-112t120 112z"/><path fill="#8f4d1b" d="M250 100q74 20 70 106h-50q24-60-20-106"/><path d="M140 116q30 20 24 60m30-74q30 24 24 70m32-62q24 22 18 54" fill="none" stroke="#f3d6a4" stroke-width="10" stroke-linecap="round"/><path d="M170 70q-14-18 0-34m34 28q-14-18 0-34m34 40q-14-18 0-34" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".7"/>',
+mapa:'<path fill="#e9dcc0" d="M0 0h400v260H0z"/><path fill="#8fc1c9" d="M0 150q90-60 150 0t140-30 110 20v120H0z"/><path fill="none" stroke="#000" stroke-width="2" opacity=".5" d="M40 40q60 40 130 10t190 20M30 74q70 40 150 14t190 14M60 14q50 24 100 8"/><path fill="none" stroke="#d8432f" stroke-width="5" stroke-dasharray="12 9" d="M60 210Q140 110 210 150t120-90"/><path stroke="#d8432f" stroke-width="7" d="m318 44 28 28m0-28-28 28"/><circle cx="60" cy="210" r="9"/>'},
+m=[['Cidades','rua','O bairro que trocou vagas de carro por bancos','Um teste de noventa dias virou lei, e o comércio foi o primeiro a pedir.','Nilo Farias','9 min'],
+['Ciência','mata','Mil microfones para ouvir a mata respirar','Pesquisadoras descobriram que o silêncio também é um dado.','Yara Teles','12 min'],
+['Cultura','pao','A receita que atravessou o oceano num bolso','Três famílias, dois países e um fermento com cem anos.','Rita Sampaio','7 min'],
+['Tecnologia','mapa','Quem decide o que aparece no mapa','Uma ilha sumiu da tela. Os moradores foram atrás do motivo.','Ícaro Bastos','14 min']];
+const nav=document.getElementById('nav'),l=document.getElementById('lista');
+const ver=c=>{l.innerHTML=m.filter(x=>c=='Tudo'||x[0]==c).map(x=>`<a href="#"><svg class="arte" viewBox="0 0 400 260" aria-hidden="true">${arte[x[1]]}</svg><div class="cat">${x[0]}</div><h2>${x[2]}</h2><p class="r">${x[3]}</p><p class="por">Por ${x[4]} · ${x[5]}</p></a>`).join('');for(const b of nav.children)b.setAttribute('aria-pressed',b.textContent==c)};
+nav.innerHTML=['Tudo','Cidades','Ciência','Cultura','Tecnologia'].map(c=>`<button>${c}</button>`).join('');
+nav.onclick=e=>{if(e.target.matches('button'))ver(e.target.textContent)};ver('Tudo');
+document.getElementById('f').onsubmit=e=>{e.preventDefault();document.getElementById('ok').textContent='Formulário de exemplo: nada foi enviado.'}}
+</script>
+</body></html>

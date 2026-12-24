@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Estoque Central</title>
+<link rel="stylesheet" href="../../fontes/fontes.css">
+<style>
+:root{--azul:#0f62fe;--tinta:#161616;--mudo:#525252;--s1:#f4f4f4;--s2:#e0e0e0}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--s1);color:var(--tinta);font:400 14px/1.4 "IBM Plex Sans",system-ui,sans-serif;letter-spacing:.16px}
+h1,h2,p{margin:0;font-weight:400}button,input,select{font:inherit;letter-spacing:inherit;color:inherit;border-radius:0}
+:focus-visible{outline:2px solid var(--azul);outline-offset:-2px}
+header{position:sticky;top:0;z-index:3;display:flex;align-items:center;height:48px;background:var(--tinta);color:#fff;padding-left:16px}
+header b{font-weight:600;margin-right:auto}header span{padding:0 16px;color:#c6c6c6}
+#m{display:none;width:48px;height:48px;margin-left:-16px;border:0;background:none;color:#fff;cursor:pointer}
+.app{display:grid;grid-template-columns:240px 1fr;min-height:calc(100vh - 48px)}
+.menu{background:#fff;border-right:1px solid var(--s2);padding-top:16px}
+.menu a{display:flex;align-items:center;gap:14px;min-height:44px;padding:0 16px;color:var(--mudo);text-decoration:none;border-left:3px solid transparent}
+.menu a:hover{background:var(--s1);color:var(--tinta)}.menu a[aria-current]{background:var(--s2);border-color:var(--azul);color:var(--tinta);font-weight:600}
+.menu svg{flex:none}.menu em{margin-left:auto;font-style:normal;background:var(--azul);color:#fff;border-radius:99px;padding:1px 8px;font-size:12px;font-weight:400}
+main{padding:32px}.cab{display:flex;align-items:end;gap:16px;margin-bottom:24px}.cab div{margin-right:auto}
+h1{font-size:42px;font-weight:300;line-height:1.2;letter-spacing:0}h2{font-size:20px;letter-spacing:0}.cab p{color:var(--mudo);margin-top:4px}
+.bt{min-height:48px;padding:0 48px 0 16px;border:0;background:var(--azul);color:#fff;cursor:pointer;white-space:nowrap}.bt:hover{background:#0050e6}
+.kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--s2);border:1px solid var(--s2);margin-bottom:24px}
+.kpi div{background:#fff;padding:16px}.kpi span{color:var(--mudo)}.kpi b{display:block;font-weight:300;font-size:36px;line-height:1.2;margin:20px 0 4px;letter-spacing:0;white-space:nowrap}.kpi .q{color:#da1e28}.kpi .s{color:#198038}
+.duo{display:grid;grid-template-columns:1.7fr 1fr;gap:24px;margin-bottom:24px}.cx{background:#fff;border:1px solid var(--s2);padding:16px}
+.barras{display:grid;grid-template-columns:repeat(7,1fr);gap:clamp(8px,2vw,24px);height:220px;margin-top:20px}
+.barras div{display:grid;grid-template-rows:1fr auto;text-align:center;color:var(--mudo);gap:8px}.barras i{align-self:end;background:var(--azul);font-style:normal;color:#fff;padding-top:6px;min-height:28px}.barras div:last-child i{background:#002d9c}
+.rep{list-style:none;margin:12px 0 0;padding:0}.rep li{padding:13px 0;border-top:1px solid var(--s2)}.rep div{display:flex;justify-content:space-between;margin-bottom:8px;gap:8px}.rep span{color:var(--mudo);white-space:nowrap}
+.rep i{display:block;height:4px;background:linear-gradient(90deg,var(--c) var(--p),var(--s2) var(--p))}
+.fer{display:flex;background:#fff;border:1px solid var(--s2);border-bottom:0;align-items:center}.fer h2{padding:0 16px;margin-right:auto}
+.fer input,.fer select{height:48px;border:0;border-left:1px solid var(--s2);background:#fff;padding:0 16px;font-size:16px}.fer input{width:260px}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--s2)}
+th{background:var(--s2);text-align:left;padding:0}th button{width:100%;min-height:48px;border:0;background:none;text-align:left;font-weight:600;padding:0 16px;cursor:pointer}th button:hover{background:#d1d1d1}
+td{padding:0 16px;height:48px;border-top:1px solid var(--s2);color:var(--mudo)}td:first-child{color:var(--tinta)}tbody tr:hover{background:var(--s1)}
+.n{text-align:right!important}th.n button{text-align:right}
+.st{display:inline-block;padding:3px 10px;border-radius:99px;font-size:12px;white-space:nowrap}.Enviado{background:#a7f0ba;color:#044317}.Separação{background:#d0e2ff;color:#002d9c}.Atrasado{background:#ffd7d9;color:#750e13}
+.pe{padding:14px 16px;background:#fff;border:1px solid var(--s2);border-top:0;color:var(--mudo)}
+@media(max-width:1055px){#m{display:block}header{padding-left:16px}.app{grid-template-columns:1fr}.menu{display:none;position:fixed;top:48px;bottom:0;left:0;width:256px;z-index:2}.menu.on{display:block}main{padding:24px}.kpi{grid-template-columns:1fr 1fr}}
+@media(max-width:671px){main{padding:20px 16px}h1{font-size:32px}.duo{grid-template-columns:1fr;gap:16px}.kpi b{font-size:28px;margin-top:10px}.kpi,.duo{margin-bottom:16px}.cab .bt{padding-right:16px}.barras{height:170px}
+.fer{flex-wrap:wrap}.fer h2{width:100%;padding:16px}.fer input,.fer select{flex:1 0 100%;border-left:0;border-top:1px solid var(--s2);width:auto}.fer input{border-left:0}
+thead{display:none}tr{display:grid;grid-template-columns:1fr auto;padding:12px 16px;gap:4px 12px;border-top:1px solid var(--s2)}td{height:auto;border:0;padding:0}td:nth-child(2){grid-row:2;grid-column:1}td:nth-child(3){display:none}td:nth-child(4){grid-row:1;grid-column:2;text-align:right}td:nth-child(5){grid-row:2;grid-column:2}td:first-child{font-weight:600}}
+</style>
+</head>
+<body>
+<header><button id="m" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><svg width="20" height="14" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M0 1h20M0 7h20M0 13h20"/></svg></button><b>Estoque Central</b><span>Lia Prado</span></header>
+<div class="app">
+<nav class="menu" id="menu" aria-label="Principal"></nav>
+<main>
+<div class="cab"><div><h1>Pedidos</h1><p>Semana de 14 a 20 de dezembro</p></div><button class="bt" id="novo">Novo pedido</button></div>
+<section class="kpi" aria-label="Indicadores"><div><span>Faturamento</span><b>R$ 84,2 mil</b><span class="s">12% acima da semana anterior</span></div><div><span>Pedidos</span><b>612</b><span class="s">48 a mais</span></div><div><span>Prazo médio de envio</span><b>1,8 dia</b><span class="s">0,3 dia mais rápido</span></div><div><span>Atrasados</span><b>9</b><span class="q">3 a mais</span></div></section>
+<div class="duo"><section class="cx"><h2>Pedidos por dia</h2><div class="barras" id="bar"></div></section><section class="cx"><h2>Repor em breve</h2><ul class="rep" id="rep"></ul></section></div>
+<div class="fer"><h2>Pedidos recentes</h2><input id="q" type="search" placeholder="Buscar cliente ou número" aria-label="Buscar pedido"><select id="s" aria-label="Filtrar por situação"><option value="">Todas as situações</option><option>Enviado</option><option>Separação</option><option>Atrasado</option></select></div>
+<table><thead><tr id="cab"></tr></thead><tbody id="tb"></tbody></table><div class="pe" id="pe" role="status"></div>
+</main></div>
+<script>
+{const $=i=>document.getElementById(i),ic=d=>`<svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="${d}"/></svg>`;
+$('menu').innerHTML=[['Visão geral','M2 2h6v6H2zM10 2h6v6h-6zM2 10h6v6H2zM10 10h6v6h-6z'],['Pedidos','M3 2h12v14H3zM6 6h6M6 9h6M6 12h4','9'],['Produtos','m9 2 7 4v7l-7 4-7-4V6zM2 6l7 4 7-4M9 10v7'],['Clientes','M9 9a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7ZM2 16q0-5 7-5t7 5'],['Relatórios','M2 16h14M4 13V8M9 13V3M14 13V6'],['Ajustes','M2 5h14M2 13h14M6 3v4M12 11v4']].map(x=>`<a href="#"${x[0]=='Pedidos'?' aria-current="page"':''}>${ic(x[1])}${x[0]}${x[2]?`<em>${x[2]}</em>`:''}</a>`).join('');
+const dia=[['seg',74],['ter',88],['qua',81],['qui',102],['sex',118],['sáb',93],['dom',56]];
+$('bar').innerHTML=dia.map(d=>`<div><i style="height:${d[1]/1.18}%">${d[1]}</i>${d[0]}</div>`).join('');
+$('rep').innerHTML=[['Caderno pautado A5',12,120],['Caneta gel preta',34,200],['Agenda 2027',41,150],['Estojo de lona',28,80]].map(r=>{const p=r[1]/r[2]*100;return`<li><div>${r[0]}<span>${r[1]} de ${r[2]}</span></div><i style="--p:${p}%;--c:${p<15?'#da1e28':'var(--azul)'}"></i></li>`}).join('');
+const p=[[4821,'Papelaria Aurora','19/12','Enviado',1240.5],[4820,'Escola Jacarandá','19/12','Separação',3875],[4819,'Livraria do Porto','18/12','Atrasado',689.9],[4818,'Ateliê Miúdo','18/12','Enviado',312.4],[4817,'Café com Letras','17/12','Enviado',954],[4816,'Colégio Ipê','17/12','Separação',5120.75],[4815,'Banca Central','16/12','Atrasado',228.3],[4814,'Estúdio Norte','15/12','Enviado',1477.2]],
+col=['Pedido','Cliente','Data','Situação','Valor'];let o=0,dir=-1;
+const n=t=>t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const ver=()=>{const q=n($('q').value.trim()),s=$('s').value,l=p.filter(x=>(!s||x[3]==s)&&n(x[0]+' '+x[1]).includes(q)).sort((a,b)=>dir*(typeof a[o]=='number'?a[o]-b[o]:a[o].localeCompare(b[o],'pt-BR')));
+$('cab').innerHTML=col.map((c,i)=>`<th class="${i==4?'n':''}" aria-sort="${i==o?(dir>0?'ascending':'descending'):'none'}"><button data-i="${i}">${c}${i==o?(dir>0?' ↑':' ↓'):''}</button></th>`).join('');
+$('tb').innerHTML=l.map(x=>`<tr><td>#${x[0]}</td><td>${x[1]}</td><td>${x[2]}</td><td><span class="st ${x[3]}">${x[3]}</span></td><td class="n">${x[4].toLocaleString('pt-BR',{style:'currency',currency:'BRL'})}</td></tr>`).join('');
+$('pe').textContent=l.length?`${l.length} de ${p.length} pedidos de exemplo`:'Nenhum pedido encontrado. Tente outro nome ou situação.'};
+$('cab').onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;dir=i==o?-dir:1;o=i;ver();$('cab').querySelector(`[data-i="${i}"]`).focus()};
+$('q').oninput=$('s').onchange=ver;ver();
+$('novo').onclick=()=>{p.unshift([Math.max(...p.map(x=>x[0]))+1,'Cliente novo','20/12','Separação',0]);ver()};
+$('m').onclick=()=>$('m').setAttribute('aria-expanded',$('menu').classList.toggle('on'))}
+</script>
+</body></html>

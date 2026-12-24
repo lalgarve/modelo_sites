@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vigia</title>
+<link rel="stylesheet" href="../../fontes/fontes.css">
+<style>
+:root{color-scheme:dark;--noite:#150f23;--fundo:#1f1633;--fio:#362d59;--lima:#c2ef4e;--rosa:#fa7faa;--mudo:#bdb8c0}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--fundo);color:#fff;font:400 15px/1.45 Rubik,system-ui,sans-serif}
+h1,h2,p{margin:0}h2{font-size:20px;font-weight:600}button,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid #9dc1f5;outline-offset:2px}
+.w{max-width:1440px;margin:auto;padding-inline:clamp(16px,2.6vw,36px)}
+nav{background:var(--noite);border-bottom:1px solid var(--fio)}nav .w{display:flex;align-items:center;gap:24px;height:64px}
+nav b{display:flex;align-items:center;gap:10px;font-size:20px;font-weight:600;margin-right:auto}
+.seg{display:flex;border:1px solid var(--fio);border-radius:8px;padding:3px}.seg button{border:0;background:none;border-radius:6px;min-height:36px;padding:0 13px;color:var(--mudo);cursor:pointer;font-weight:500}.seg button[aria-pressed=true]{background:#fff;color:var(--noite)}
+.topo{display:flex;align-items:center;gap:24px;padding-block:32px 28px}
+h1{font-size:clamp(30px,3.9vw,52px);font-weight:500;line-height:1.12;margin-right:auto;text-wrap:balance}mark{background:var(--rosa);color:var(--noite);padding:0 .18em;border-radius:6px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.topo svg{flex:none;width:clamp(120px,14vw,190px)}
+.g{display:grid;grid-template-columns:2fr 1fr;gap:16px;padding-bottom:40px}
+.cx{background:var(--noite);border:1px solid var(--fio);border-radius:12px;padding:20px}
+.cab{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;margin-bottom:14px}.cab h2{margin-right:auto}.cab span{color:var(--mudo)}
+.agora{display:flex;gap:36px;margin-bottom:8px}.agora b{display:block;white-space:nowrap;font-size:34px;font-weight:500;line-height:1.2;font-variant-numeric:tabular-nums}.agora span{color:var(--mudo);font-size:14px}
+#gr{display:block;width:100%;height:250px}#gr text{fill:var(--mudo);font-size:13px}
+.inc{list-style:none;margin:0;padding:0}.inc li{padding:14px 0;border-top:1px solid var(--fio)}.inc b{display:block;font-weight:500;font-size:16px}.inc p{color:var(--mudo);font-size:14px;margin-top:3px}
+.inc button{margin-top:10px;min-height:40px;padding:0 16px;border:0;border-radius:8px;background:#fff;color:var(--noite);font-weight:600;font-size:14px;cursor:pointer}
+.tag{display:inline-block;font-size:13px;font-weight:600;border-radius:5px;padding:1px 8px;margin-bottom:6px;color:var(--noite);background:var(--lima)}.tag.r{background:var(--rosa)}
+.sv{display:grid;grid-template-columns:11em 1fr 5.5em;gap:16px;align-items:center;padding:11px 0;border-top:1px solid var(--fio)}.sv b{font-weight:500}
+.up{display:flex;gap:3px;height:28px}.up i{flex:1;border-radius:2px;background:var(--lima)}.up i.m{background:#6a5fc1}.up i.r{background:var(--rosa)}.sv span{text-align:right;font-variant-numeric:tabular-nums}
+.leg{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--mudo);padding-top:14px;border-top:1px solid var(--fio)}.leg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:7px}
+.log{font:400 13px/1.6 "JetBrains Mono",monospace;height:296px;overflow:auto;margin:0}.log div{display:grid;grid-template-columns:5.6em 1fr;gap:10px;padding:5px 0;border-top:1px solid var(--fio);overflow-wrap:anywhere}.log time{color:var(--mudo)}.log .e{color:var(--rosa)}
+.nota{font-size:14px;color:var(--mudo);padding-bottom:28px}
+@media(max-width:960px){.g{grid-template-columns:1fr}.log{height:220px}}
+@media(max-width:600px){nav .w{gap:8px}.topo svg{display:none}.topo{padding-block:24px 20px}.seg button{padding:0 10px}.sv{grid-template-columns:1fr auto;gap:8px}.up{grid-column:1/-1;grid-row:2}.up{gap:2px}.agora{gap:20px}.agora b{font-size:25px}#gr{height:200px}.cx{padding:16px}}
+</style>
+</head>
+<body>
+<nav><div class="w"><b><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M2 15Q15-1 28 15 15 31 2 15Z" fill="#fff"/><circle cx="15" cy="15" r="6.5" fill="#422082"/><circle cx="17" cy="13" r="2" fill="#c2ef4e"/></svg>Vigia</b><div class="seg" id="seg" role="group" aria-label="Período"><button>1 h</button><button>24 h</button><button>7 d</button></div></div></nav>
+<div class="w">
+<header class="topo"><h1>Cinco serviços no ar, <mark>pagamentos lentos</mark></h1>
+<svg viewBox="0 0 200 120" aria-hidden="true"><path d="M52 118 40 40l22 18q38-22 76 0l22-18-12 78Z" fill="#6a5fc1"/><path d="M100 48q20 0 38 10l22-18-12 78h-48Z" fill="#422082"/><circle cx="78" cy="78" r="20" fill="#fff"/><circle cx="122" cy="78" r="20" fill="#fff"/><circle cx="83" cy="80" r="9" fill="#150f23"/><circle cx="127" cy="80" r="9" fill="#150f23"/><circle cx="86" cy="77" r="3" fill="#c2ef4e"/><circle cx="130" cy="77" r="3" fill="#c2ef4e"/><path d="m94 94 6 10 6-10Z" fill="#fa7faa"/><path d="M0 118h200" stroke="#fff" stroke-width="3"/></svg></header>
+<main class="g">
+<section class="cx"><div class="cab"><h2>Tempo de resposta</h2><span id="per"></span></div><div class="agora"><div><b id="a"></b><span>agora</span></div><div><b id="md"></b><span>média</span></div><div><b id="px"></b><span>pico</span></div></div><svg id="gr" role="img" aria-label="Gráfico do tempo de resposta"></svg></section>
+<section class="cx"><div class="cab"><h2>Incidentes</h2><span id="ab"></span></div><ul class="inc" id="inc"></ul></section>
+<section class="cx"><div class="cab"><h2>Disponibilidade</h2><span>últimos 30 dias</span></div><div id="sv"></div><div class="leg"><span><i style="background:var(--lima)"></i>Normal</span><span><i style="background:#6a5fc1"></i>Lento</span><span><i style="background:var(--rosa)"></i>Fora do ar</span></div></section>
+<section class="cx"><div class="cab"><h2>Registros</h2><span>ao vivo</span></div><div class="log" id="log" tabindex="0" aria-label="Registros recentes"></div></section>
+</main><p class="nota">Dados simulados para demonstração.</p></div>
+<script>
+{const $=i=>document.getElementById(i);let sem=7;const rnd=()=>(sem=sem*16807%2147483647)/2147483647;
+const faz=(b,v)=>Array.from({length:60},(_,i)=>Math.round(b+Math.sin(i/6)*v+rnd()*v+(i>40&&i<48?v*3.2:0)));
+const d={'1 h':faz(150,22),'24 h':faz(170,40),'7 d':faz(160,58)},rot={'1 h':['60 min atrás','30 min','agora'],'24 h':['24 h atrás','12 h','agora'],'7 d':['7 dias atrás','3 dias','agora']};let k='1 h';
+const des=()=>{const s=d[k],W=$('gr').clientWidth,H=$('gr').clientHeight,mx=Math.ceil(Math.max(...s)/100)*100,x=i=>44+i*(W-50)/59,y=v=>H-28-v/mx*(H-42);
+const l=s.map((v,i)=>(i?'L':'M')+x(i).toFixed(1)+' '+y(v).toFixed(1)).join('');
+$('gr').innerHTML=[0,mx/2,mx].map(v=>`<path d="M44 ${y(v)}H${W-6}" stroke="#362d59"/><text x="36" y="${y(v)+4}" text-anchor="end">${v}</text>`).join('')+`<path d="${l}L${x(59)} ${y(0)}L44 ${y(0)}Z" fill="#c2ef4e" opacity=".12"/><path d="${l}" fill="none" stroke="#c2ef4e" stroke-width="2.5" stroke-linejoin="round"/><circle cx="${x(59)}" cy="${y(s[59])}" r="5" fill="#fff"/>`+rot[k].map((t,i)=>`<text x="${[44,(W+38)/2,W-6][i]}" y="${H-6}" text-anchor="${['start','middle','end'][i]}">${t}</text>`).join('');
+$('a').textContent=s[59]+' ms';$('md').textContent=Math.round(s.reduce((a,b)=>a+b)/60)+' ms';$('px').textContent=Math.max(...s)+' ms';$('per').textContent={'1 h':'última hora','24 h':'últimas 24 horas','7 d':'últimos 7 dias'}[k];
+for(const b of $('seg').children)b.setAttribute('aria-pressed',b.textContent==k)};
+$('seg').onclick=e=>{if(e.target.matches('button')){k=e.target.textContent;des()}};
+const ro=new ResizeObserver(des);ro.observe($('gr'));
+const inc=[['Pagamentos respondendo devagar','Começou há 23 min. Banco parceiro instável.',0],['Fila de e-mails acumulada','Resolvido hoje às 9h12, durou 8 min.',1],['Certificado renovado','Resolvido ontem às 22h40.',1]];
+const vi=()=>{$('inc').innerHTML=inc.map((x,i)=>`<li><span class="tag ${x[2]?'':'r'}">${x[2]?'Resolvido':'Aberto'}</span><b>${x[0]}</b><p>${x[1]}</p>${x[2]?'':`<button data-i="${i}">Marcar como resolvido</button>`}</li>`).join('');const n=inc.filter(x=>!x[2]).length;$('ab').textContent=n?n+' aberto':'nenhum aberto'};
+$('inc').onclick=e=>{const i=e.target.dataset.i;if(i){inc[i][2]=1;inc[i][1]='Resolvido agora.';vi();document.querySelector('h1').textContent='Todos os seis serviços no ar'}};vi();
+$('sv').innerHTML=[['Site','100%',{}],['API','99,98%',{11:'m'}],['Pagamentos','99,71%',{17:'r',28:'m',29:'m'}],['E-mails','99,94%',{29:'m',6:'m'}],['Busca','100%',{}],['Arquivos','99,89%',{21:'r'}]].map(s=>`<div class="sv"><b>${s[0]}</b><div class="up" aria-hidden="true">${Array.from({length:30},(_,i)=>`<i class="${s[2][i]||''}"></i>`).join('')}</div><span>${s[1]}</span></div>`).join('');
+const msg=[['GET /produtos 200 em 84 ms'],['POST /pagamentos 504 em 3021 ms',1],['GET /busca 200 em 41 ms'],['fila de e-mails: 3 mensagens'],['POST /pagamentos 200 em 1280 ms'],['GET /conta 200 em 97 ms'],['cópia de segurança concluída']];let c=0;
+const add=t=>{const m=msg[c++%msg.length],e=document.createElement('div');e.className=m[1]?'e':'';e.innerHTML=`<time>${t.toLocaleTimeString('pt-BR')}</time><span>${m[0]}</span>`;$('log').prepend(e);while($('log').children.length>40)$('log').lastChild.remove()};
+for(let i=9;i;i--)add(new Date(Date.now()-i*4000));
+setInterval(()=>{if(document.hidden)return;add(new Date);d['1 h'].shift();d['1 h'].push(Math.round(140+rnd()*50));if(k=='1 h')des()},4000)}
+</script>
+</body></html>

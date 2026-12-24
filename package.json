@@ -1,0 +1,13 @@
+{
+  "name": "modelo-sites",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "gerar": "node ferramentas/gerar.mjs",
+    "capturas": "node ferramentas/capturas.mjs",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "playwright": "^1.50.0"
+  }
+}
