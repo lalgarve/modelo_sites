@@ -19,7 +19,7 @@ dialog{width:100vw;height:100dvh;max-width:none;max-height:none;border:0;padding
 </style></head><body>
 <nav><div id="nv" role="group" aria-label="Séries"></div><h1>Helena Prado</h1><div><a href="#contato">Contato</a></div></nav>
 <main><button class="capa" data-i="0" aria-label="Ampliar Duna, 2026"></button><div class="leg"><b>Duna</b><span>Lençóis, 2026</span></div><section class="gr" id="gr"></section>
-<section class="inf" id="contato"><div><h2>Helena Prado</h2><p>Fotografa pessoas, roupas e lugares vazios. Trabalha com luz natural e, sempre que pode, com uma imagem só.</p><form id="f"><input type="email" required placeholder="voce@exemplo.com" aria-label="Seu e-mail"><button>Escrever</button></form><p id="ok" role="status"></p></div><ul><li><b>Exposições</b></li><li>Vento, Galeria Norte<span>2026</span></li><li>Doze casas, Sala Aberta<span>2024</span></li><li>Sal, Museu do Porto<span>2022</span></li></ul></section></main>
+<section class="inf" id="contato"><div><h2>Helena Prado</h2><p>Fotografa pessoas, roupas e lugares vazios. Trabalha com luz natural e, sempre que pode, com uma imagem só.</p><form id="contatar"><input type="email" required placeholder="voce@exemplo.com" aria-label="Seu e-mail"><button>Escrever</button></form><p id="ok" role="status"></p></div><ul><li><b>Exposições</b></li><li>Vento, Galeria Norte<span>2026</span></li><li>Doze casas, Sala Aberta<span>2024</span></li><li>Sal, Museu do Porto<span>2022</span></li></ul></section></main>
 <footer><span>São Luís e São Paulo</span><span>Artista e obras fictícias, imagens ilustradas</span></footer>
 <dialog id="dg" aria-label="Imagem ampliada"><div id="im" style="padding:0;display:block;min-height:0"></div><div><button id="an">Anterior</button><span id="lg"></span><span><button id="px">Próxima</button><button id="fe">Fechar</button></span></div></dialog>
 <script>
@@ -35,5 +35,5 @@ const sv=(x,s)=>`<svg viewBox="0 0 ${x[3]}" preserveAspectRatio="xMidYMid ${s||'
 document.querySelector('.capa').innerHTML=sv(F[0]);const ver=()=>{$('gr').innerHTML=F.map((x,i)=>i&&(f=='Tudo'||x[2]==f)?`<button data-i="${i}" class="${x[3][0]=='9'?'l':''}">${sv(x)}<span><b>${x[0]}</b><br><small>${x[1]}</small></span></button>`:'').join('');for(const b of $('nv').children)b.setAttribute('aria-pressed',b.textContent==f)};
 $('nv').innerHTML=['Tudo','Pessoas','Moda','Lugares'].map(x=>`<button>${x}</button>`).join('');$('nv').onclick=e=>{if(e.target.matches('button')){f=e.target.textContent;ver()}};ver();
 const ab=i=>{c=(i+F.length)%F.length;$('im').innerHTML=sv(F[c],'meet');$('lg').textContent=F[c][0]+', '+F[c][1]};document.addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(b){ab(+b.dataset.i);$('dg').showModal()}});$('an').onclick=()=>ab(c-1);$('px').onclick=()=>ab(c+1);$('fe').onclick=()=>$('dg').close();$('dg').onkeydown=e=>{if(e.key=='ArrowLeft')ab(c-1);if(e.key=='ArrowRight')ab(c+1)};
-$('f').onsubmit=e=>{e.preventDefault();$('ok').textContent='Formulário de exemplo: nada foi enviado.'}}
+$('contatar').onsubmit=e=>{e.preventDefault();$('ok').textContent='Formulário de exemplo: nada foi enviado.'}}
 </script></body></html>
